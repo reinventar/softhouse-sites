@@ -1,0 +1,864 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Karolaine Ribeiro · Nutricionista em São João del Rei</title>
+<meta name="description" content="Nutricionista em São João del Rei (CRN-9 23955). Emagrecimento, obesidade, canetas emagrecedoras, bariátrica, lipedema e menopausa. Presencial e online.">
+<meta property="og:title" content="Karolaine Ribeiro · Nutrição Clínica">
+<meta property="og:description" content="Emagrecer com leveza. Cuidar com ciência. Presencial em São João del Rei e online.">
+<meta property="og:image" content="https://karolaine.reinventar.dev/og.jpg">
+<link rel="icon" href="img/logo-kr.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="preconnect" href="https://images.pexels.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F7F5F0;--card:#FFFFFF;--ink:#14211E;--mut:#5B6662;--line:#E5E1D8;--teal:#127468;--deep:#0E3B35;--mint:#E4F1EC;--wood:#5B3F2B;--wood2:#8A6447;--sand:#E9DFCF;--orange:#EAA337}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:'Inter Tight',system-ui,sans-serif;color:var(--ink);background:var(--bg);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img{display:block;max-width:100%}
+.it{font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;letter-spacing:-.01em}
+.mono{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase}
+.wrap{max-width:1320px;margin:0 auto;padding:0 40px}
+.tag{display:inline-flex;align-items:center;gap:10px;color:var(--teal)}
+.tag i{width:7px;height:7px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 4px rgba(18,116,104,.14)}
+.btn{display:inline-flex;align-items:center;gap:12px;background:var(--ink);color:#fff;text-decoration:none;font:inherit;font-size:15px;font-weight:500;padding:17px 26px;border-radius:14px;border:0;cursor:pointer;transition:transform .3s ease,background .3s ease,box-shadow .3s ease}
+.btn:hover{transform:translateY(-2px);background:var(--teal);box-shadow:0 16px 40px rgba(18,116,104,.28)}
+.btn svg{transition:transform .3s ease}.btn:hover svg{transform:translateX(4px)}
+.btn.lt{background:#fff;color:var(--ink)}.btn.lt:hover{background:var(--mint)}
+.lnk{font-size:15px;font-weight:500;text-decoration:none;padding:17px 4px;border-bottom:1px solid currentColor}
+h1,h2,h3{font-weight:500;letter-spacing:-.035em;margin:0}
+
+/* real fruit cut-outs */
+.fr{position:absolute;border-radius:50%;background:var(--img) center/cover no-repeat;mix-blend-mode:multiply;-webkit-mask-image:radial-gradient(closest-side,#000 64%,transparent 100%);mask-image:radial-gradient(closest-side,#000 64%,transparent 100%);will-change:transform;pointer-events:none}
+
+/* intro */
+#intro{position:fixed;inset:0;z-index:300;background:var(--deep);display:flex;align-items:center;justify-content:center;animation:introOut 1.1s cubic-bezier(.8,0,.2,1) 1.3s forwards}
+#intro div{display:flex;align-items:center;gap:18px;color:#fff;animation:fadeUp .9s cubic-bezier(.16,.8,.2,1) both}
+#intro img{width:64px;height:62px;object-fit:contain;background:#fff;border-radius:50%;padding:6px}
+#intro b{font-weight:500;font-size:20px;letter-spacing:-.02em}
+#intro small{display:block;color:#A9CFC6;margin-top:4px}
+@keyframes introOut{to{transform:translateY(-100%);visibility:hidden}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+
+/* chrome */
+.bar{position:fixed;left:0;top:0;height:2px;width:100%;background:var(--teal);transform:scaleX(0);transform-origin:left;z-index:150}
+.hd{position:fixed;left:0;right:0;top:14px;z-index:140;display:flex;justify-content:center;padding:0 20px;transition:top .4s ease}
+.hd .in{width:100%;max-width:1320px;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:10px 10px 10px 14px;border-radius:20px;background:rgba(255,255,255,.72);backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4);border:1px solid rgba(255,255,255,.8);box-shadow:0 10px 40px rgba(20,33,30,.06)}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand img{width:44px;height:42px;object-fit:contain}
+.brand b{display:block;font-weight:600;font-size:15px;letter-spacing:-.01em}
+.brand .mono{display:block;font-size:10px;color:var(--mut);margin-top:2px}
+.nav{display:flex;gap:6px}
+.nav a{text-decoration:none;font-size:14px;color:var(--mut);padding:10px 14px;border-radius:10px;transition:background .25s ease,color .25s ease}
+.nav a:hover{background:#fff;color:var(--ink)}
+.hd .btn{padding:13px 20px;font-size:14px;border-radius:12px}
+.prev{position:fixed;left:20px;bottom:22px;z-index:130;background:rgba(20,33,30,.88);color:#fff;padding:8px 14px;border-radius:999px;font-size:10px}
+
+/* hero */
+.hero{position:relative;min-height:100vh;padding:118px 0 40px;overflow:hidden}
+.hero .grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:56px;align-items:stretch;min-height:calc(100vh - 158px)}
+.hl{position:relative;display:flex;flex-direction:column;justify-content:center;gap:30px;z-index:2;padding:20px 0}
+.slides{position:relative;display:grid}
+.sl{grid-area:1/1;opacity:0;visibility:hidden;transform:translateY(20px);transition:opacity .9s ease,transform 1.1s cubic-bezier(.16,.8,.2,1),visibility .9s;display:flex;flex-direction:column;gap:24px}
+.sl.on{opacity:1;visibility:visible;transform:none}
+.sl h1,.sl h2{font-size:clamp(50px,5.6vw,92px);line-height:.96}
+.sl h1 .it,.sl h2 .it{color:var(--teal);font-size:1.08em}
+.sl p{margin:0;font-size:19px;line-height:1.55;color:var(--mut);max-width:480px}
+.acts{display:flex;flex-wrap:wrap;align-items:center;gap:22px}
+.ctl{display:flex;align-items:center;gap:16px}
+.ctl button{width:64px;height:30px;padding:0;border:0;background:none;cursor:pointer;display:flex;align-items:center}
+.ctl button span{display:block;width:100%;height:3px;border-radius:3px;background:var(--line);overflow:hidden}
+.ctl button i{display:block;height:3px;background:var(--teal);transform:scaleX(0);transform-origin:left}
+.ctl button i.run{animation:fill 6.5s linear forwards}
+@keyframes fill{to{transform:scaleX(1)}}
+.ctl .mono{color:var(--mut);margin-left:6px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;max-width:560px}
+.stat{background:rgba(255,255,255,.7);border:1px solid var(--line);border-radius:16px;padding:14px 16px;backdrop-filter:blur(10px)}
+.stat .mono{color:var(--mut);font-size:10px}
+.stat b{display:block;margin-top:6px;font-weight:500;font-size:15px;letter-spacing:-.01em}
+.panel{position:relative;border-radius:34px;overflow:hidden;background:var(--sand);transform-origin:center top;will-change:transform;clip-path:inset(0 0 100% 0 round 34px);animation:panelIn 1.4s cubic-bezier(.7,0,.2,1) 1.6s forwards}
+@keyframes panelIn{to{clip-path:inset(0 0 0 0 round 34px)}}
+.panel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.4s ease,transform 9s ease;transform:scale(1.08)}
+.panel img.on{opacity:1;transform:scale(1)}
+.panel img.hmove{transition:transform 2.4s cubic-bezier(.16,.8,.2,1),object-position 2.4s cubic-bezier(.16,.8,.2,1)}
+.panel img.hmove[data-s="0"]{transform:scale(1.02) translate(0,0);object-position:50% 30%}
+.panel img.hmove[data-s="1"]{transform:scale(1.14) translate(-3%,2%);object-position:56% 26%}
+.panel img.hmove[data-s="2"]{transform:scale(1.08) translate(3%,-1%);object-position:44% 34%}
+.panel img:nth-child(1){object-position:46% 36%}
+.panel img:nth-child(2){object-position:52% 40%}
+.panel::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,59,53,0) 55%,rgba(14,59,53,.55) 100%)}
+.glass{position:absolute;z-index:2;background:rgba(255,255,255,.18);backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4);border:1px solid rgba(255,255,255,.35);border-radius:18px;color:#fff}
+.g1{left:22px;bottom:22px;right:22px;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 16px}
+.g1 .who{display:flex;align-items:center;gap:12px}
+.g1 .who img{position:static;opacity:1;transform:none;width:46px;height:46px;border-radius:50%;background:#fff;object-fit:contain;padding:3px}
+.g1 b{display:block;font-weight:500;font-size:16px}
+.g1 .mono{color:#D8ECE6;font-size:10px}
+.g1 .live{display:flex;align-items:center;gap:8px;font-size:12px}
+.g1 .live i{width:8px;height:8px;border-radius:50%;background:#7CE0B5;animation:pulse 2s ease-out infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(124,224,181,.6)}100%{box-shadow:0 0 0 10px rgba(124,224,181,0)}}
+.g2{right:22px;top:22px;padding:12px 14px;display:flex;align-items:center;gap:10px;font-size:13px}
+.cue{position:absolute;left:40px;bottom:26px;display:flex;align-items:center;gap:12px;color:var(--mut)}
+.cue i{width:42px;height:1px;background:var(--line);position:relative;overflow:hidden}
+.cue i::after{content:"";position:absolute;top:0;left:-40%;width:40%;height:1px;background:var(--teal);animation:cue 2s ease-in-out infinite}
+@keyframes cue{to{left:100%}}
+
+/* logos strip */
+.strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;padding:26px 0;background:var(--bg)}
+.strip div{display:flex;gap:56px;width:max-content;animation:marq 40s linear infinite;align-items:center;white-space:nowrap;font-size:30px;letter-spacing:-.03em}
+.strip .it{color:var(--teal)}
+.strip span.d{width:8px;height:8px;border-radius:50%;background:var(--orange)}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+/* sticky scenes */
+.scene{position:relative}
+.stick{position:sticky;top:0;height:100vh;overflow:hidden}
+
+/* scene: reveal circle */
+#prato{height:240vh}
+#prato .stick{background:var(--bg)}
+.circle{position:absolute;inset:0;will-change:clip-path}
+.circle img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%;will-change:transform}
+.circle::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 30% 50%,rgba(20,14,8,.72) 0%,rgba(20,14,8,.35) 55%,rgba(20,14,8,.1) 100%);opacity:var(--o,0)}
+.ptitle{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);text-align:center;width:min(1100px,92vw);z-index:3;pointer-events:none}
+.ptitle h2{font-size:clamp(46px,7vw,120px);line-height:.92}
+.ptitle h2 .it{color:var(--teal)}
+.ptext{position:absolute;left:max(40px,calc(50vw - 620px));top:50%;transform:translateY(-50%);max-width:560px;color:#fff;z-index:4;opacity:0}
+.ptext h2{font-size:clamp(44px,5.4vw,88px);line-height:.95;margin:18px 0 22px}
+.ptext h2 .it{color:#F3C784}
+.ptext p{margin:0;font-size:19px;line-height:1.6;color:#F1E9DF;max-width:460px}
+.ptext .tag{color:#F3C784}.ptext .tag i{background:#F3C784;box-shadow:0 0 0 4px rgba(243,199,132,.2)}
+.chipsF{position:absolute;right:max(40px,calc(50vw - 620px));bottom:60px;display:flex;flex-direction:column;gap:10px;z-index:4;opacity:0}
+.chipsF .glass{position:static;padding:12px 16px;display:flex;align-items:center;gap:12px;font-size:14px}
+.chipsF .glass i{width:8px;height:8px;border-radius:50%;background:#F3C784}
+
+/* scene: 90 dias */
+#zoom{height:240vh}
+#zoom .stick{background:var(--bg)}
+.zimg{position:absolute;inset:0;overflow:hidden;will-change:clip-path}
+.zimg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 32%;will-change:transform}
+.zimg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,59,53,.86) 0%,rgba(14,59,53,.45) 45%,rgba(14,59,53,0) 72%);opacity:var(--o,0)}
+.zimg.warm::after{background:linear-gradient(90deg,rgba(30,20,12,.82) 0%,rgba(30,20,12,.45) 48%,rgba(30,20,12,.08) 80%)}
+.zimg{clip-path:inset(30% 17% 7% 17% round 28px);background:var(--sand)}
+.zlabel{transition:none;will-change:transform,opacity}
+#ptext h2 .it{color:#F3C784}
+#ptext .tag{color:#F3C784}#ptext .tag i{background:#F3C784;box-shadow:0 0 0 4px rgba(243,199,132,.2)}
+#ptext p{color:#F1E9DF}
+.zlabel{position:absolute;left:0;right:0;top:10vh;text-align:center;z-index:2;padding:0 22px}
+.zlabel h2{font-size:clamp(34px,4.4vw,64px);line-height:1}
+.zlabel h2 .it{color:var(--teal)}
+.ztext{position:absolute;left:max(40px,calc(50vw - 620px));top:50%;transform:translateY(-50%);color:#fff;max-width:540px;z-index:3;opacity:0}
+.ztext .tag{color:#9FE0CF}.ztext .tag i{background:#9FE0CF}
+.ztext h2{font-size:clamp(44px,5.4vw,86px);line-height:.95;margin:18px 0 22px}
+.ztext h2 .it{color:#F3C784}
+.ztext p{margin:0 0 30px;font-size:19px;line-height:1.6;color:#E3F0EC}
+
+/* services horizontal */
+#serv{height:520vh}
+#serv .stick{display:flex;flex-direction:column;justify-content:center;gap:40px;background:var(--bg)}
+.shead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:20px}
+.shead h2{font-size:clamp(40px,4.8vw,78px);line-height:.96;margin-top:16px}
+.shead h2 .it{color:var(--teal)}
+.shead .count{font-size:15px;color:var(--mut)}
+.shead .count b{font-weight:500;color:var(--ink);font-size:28px;letter-spacing:-.03em}
+.track{display:flex;gap:22px;padding-left:max(40px,calc(50vw - 620px));will-change:transform}
+.card{flex:none;width:min(380px,80vw);height:min(540px,62vh);border-radius:28px;background:#fff;border:1px solid var(--line);overflow:hidden;display:flex;flex-direction:column;transition:transform .5s cubic-bezier(.16,.8,.2,1),box-shadow .5s ease}
+.card:hover{transform:translateY(-8px);box-shadow:0 30px 70px rgba(20,33,30,.12)}
+.card .ph{position:relative;flex:1.15;background:var(--img) var(--pos,center)/cover no-repeat,var(--sand);transition:transform 1.2s cubic-bezier(.16,.8,.2,1)}
+.card:hover .ph{transform:scale(1.06)}
+.card .ph .mono{position:absolute;left:16px;top:16px;background:rgba(255,255,255,.85);backdrop-filter:blur(8px);padding:7px 10px;border-radius:8px;color:var(--ink)}
+.card .tx{flex:1;padding:24px 26px 26px;display:flex;flex-direction:column;gap:10px;background:#fff;position:relative}
+.card h3{font-size:27px;line-height:1.05}
+.card p{margin:0;font-size:15px;line-height:1.55;color:var(--mut)}
+.card a{margin-top:auto;display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:500;color:var(--teal);text-decoration:none}
+.card.intro{background:var(--deep);border-color:var(--deep);color:#fff;padding:34px;justify-content:space-between}
+.card.intro p{color:#B9D9D1;font-size:17px}
+.card.intro h3{font-size:40px}
+.card.intro h3 .it{color:#F3C784}
+
+/* wood */
+.wood{position:relative;padding:170px 0;color:#F4ECE2;overflow:hidden;background:var(--wood)}
+.wood .tex{position:absolute;inset:-20% 0;background:url('https://images.unsplash.com/photo-1736506159776-22ca388780fa?auto=format&fit=crop&w=1800&q=70') center/cover;will-change:transform}
+.wood::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(38,24,14,.86) 0%,rgba(38,24,14,.62) 55%,rgba(38,24,14,.4) 100%)}
+.wood .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:70px;align-items:center}
+.wood blockquote{margin:0;font-size:clamp(38px,4.6vw,74px);line-height:1.02;letter-spacing:-.035em;font-weight:400}
+.wood blockquote .it{color:#F3C784}
+.wood cite{display:block;margin-top:34px;font-style:normal;color:#D6C3AE}
+.wood .wpic{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:.82;box-shadow:0 40px 90px rgba(0,0,0,.35)}
+.wood .wpic img{width:100%;height:100%;object-fit:cover;transform:scale(1.12);will-change:transform}
+.wood .wpic .glass{left:16px;bottom:16px;padding:12px 14px;font-size:13px;display:flex;align-items:center;gap:10px}
+
+/* about */
+.sec{position:relative;padding:150px 0}
+.about{display:grid;grid-template-columns:.95fr 1.05fr;gap:80px;align-items:center}
+.about .pic{position:relative;border-radius:30px;overflow:hidden;aspect-ratio:.8}
+.about .pic img{width:100%;height:100%;object-fit:cover;object-position:50% 38%;transform:scale(1.12);will-change:transform}
+.about .pic .glass{left:18px;top:18px;padding:10px 14px;font-size:13px;display:flex;align-items:center;gap:10px}
+.about h2{font-size:clamp(44px,5vw,80px);line-height:.95;margin:18px 0 26px}
+.about h2 .it{color:var(--teal)}
+.about p{margin:0 0 16px;font-size:18px;line-height:1.65;color:var(--mut)}
+.table{margin-top:36px;border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:150px 1fr auto;gap:20px;align-items:center;padding:20px 0;border-bottom:1px solid var(--line);transition:padding .3s ease}
+.row:hover{padding-left:10px}
+.row .mono{color:var(--mut)}
+.row b{font-weight:500;font-size:20px;letter-spacing:-.02em}
+.row span:last-child{color:var(--mut);font-size:14px}
+
+/* method */
+.method{margin-top:150px}
+.mhead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:20px;margin-bottom:50px}
+.mhead h2{font-size:clamp(40px,4.6vw,74px);line-height:.96;margin-top:16px}
+.mhead h2 .it{color:var(--teal)}
+.mline{height:2px;background:var(--line);border-radius:2px;margin-bottom:34px;overflow:hidden}
+.mline i{display:block;height:2px;background:var(--teal);transform-origin:left;transform:scaleX(0)}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.step{background:#fff;border:1px solid var(--line);border-radius:24px;padding:30px;transition:border-color .4s ease,transform .4s ease}
+.step.lit{border-color:var(--teal)}
+.step .mono{color:var(--teal)}
+.step h3{font-size:26px;margin:40px 0 10px}
+.step p{margin:0;font-size:16px;line-height:1.6;color:var(--mut)}
+
+/* goal */
+.goal{margin-top:150px;display:grid;grid-template-columns:1.05fr .95fr;gap:0;border-radius:32px;overflow:hidden;background:#fff;border:1px solid var(--line)}
+.goal .l{padding:60px 56px}
+.goal h2{font-size:clamp(38px,4.2vw,66px);line-height:.98;margin:16px 0 30px}
+.goal h2 .it{color:var(--teal)}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips button{font:inherit;font-size:15px;cursor:pointer;padding:13px 18px;border-radius:12px;background:var(--bg);color:var(--ink);border:1px solid var(--line);transition:all .25s ease}
+.chips button:hover{border-color:var(--teal)}
+.chips button[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.goal .r{position:relative;min-height:460px;background:var(--sand);overflow:hidden;color:#fff}
+.goal .r .gimg{position:absolute;inset:0;background:var(--img) center/cover;transition:opacity .6s ease,transform 1.2s ease}
+.goal .r::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,59,53,0) 30%,rgba(14,59,53,.88) 100%)}
+.goal .r .gt{position:absolute;left:34px;right:34px;bottom:34px;z-index:2;display:flex;flex-direction:column;gap:12px}
+.goal .r .mono{color:#BFE5DA}
+.goal .r h3{font-size:36px;line-height:1}
+.goal .r p{margin:0;font-size:16px;line-height:1.55;color:#E3F0EC;max-width:400px}
+.goal .r .btn{align-self:flex-start;margin-top:8px}
+
+/* faq + contact */
+.faq{margin-top:150px;display:grid;grid-template-columns:.8fr 1.2fr;gap:70px}
+.faq h2{font-size:clamp(40px,4.4vw,70px);line-height:.96;margin-top:16px}
+.faq h2 .it{color:var(--teal)}
+details{border-bottom:1px solid var(--line);padding:24px 0}
+details:first-child{border-top:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;font-size:19px;font-weight:500;letter-spacing:-.01em;display:flex;justify-content:space-between;gap:20px;min-height:28px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";flex:none;width:28px;height:28px;border-radius:8px;background:var(--mint) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%23127468' stroke-width='2.4' stroke-linecap='round'%3E%3Cpath d='M12 5v14M5 12h14'/%3E%3C/svg%3E") center no-repeat;transition:transform .3s ease}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin:12px 0 0;font-size:16px;line-height:1.65;color:var(--mut)}
+.contact{position:relative;margin-top:150px;border-radius:36px;overflow:hidden;background:var(--deep);color:#fff;display:grid;grid-template-columns:1fr 1fr}
+.contact .l{padding:clamp(36px,5vw,70px)}
+.contact h2{font-size:clamp(42px,5vw,80px);line-height:.95;margin:16px 0 20px}
+.contact h2 .it{color:#F3C784}
+.contact p{margin:0 0 28px;font-size:18px;line-height:1.6;color:#B9D9D1}
+.contact .tag{color:#9FE0CF}.contact .tag i{background:#9FE0CF}
+.contact address{font-style:normal;margin-top:30px;display:flex;flex-direction:column;gap:6px;font-size:15px;color:#B9D9D1}
+.contact .r{position:relative;min-height:480px}
+.contact .r img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.contact form{position:absolute;left:28px;right:28px;bottom:28px;display:flex;flex-direction:column;gap:12px;padding:22px;border-radius:22px;background:rgba(14,59,53,.55);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border:1px solid rgba(255,255,255,.2)}
+.contact input,.contact textarea{font:inherit;font-size:16px;color:#fff;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);border-radius:12px;padding:14px 16px;outline:none;transition:border-color .3s ease}
+.contact input::placeholder,.contact textarea::placeholder{color:#B9D9D1}
+.contact input:focus,.contact textarea:focus{border-color:#9FE0CF}
+footer{padding:50px 0 100px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center;color:var(--mut)}
+footer img{width:56px;height:54px;object-fit:contain}
+.wa{position:fixed;right:20px;bottom:20px;z-index:135;width:58px;height:58px;border-radius:18px;background:var(--teal);display:flex;align-items:center;justify-content:center;box-shadow:0 14px 36px rgba(18,116,104,.4);transition:transform .3s ease}
+.wa:hover{transform:translateY(-3px)}
+
+.rv{opacity:0;transform:translateY(36px);transition:opacity 1s ease,transform 1.1s cubic-bezier(.16,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+.d1{transition-delay:.12s}.d2{transition-delay:.24s}
+
+
+.player video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#0A2E29;z-index:5}
+.player.vid .play,.player.vid .pbar,.player.vid .pt{display:none}
+/* para quem */
+.quem{padding:110px 0 30px}
+.quem .wrap{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:end}
+.quem h2{font-size:clamp(36px,4.2vw,66px);line-height:.98;margin-top:16px}
+.quem h2 .it{color:var(--teal)}
+.quem p{margin:0 0 22px;font-size:18px;line-height:1.6;color:var(--mut)}
+.qchips{display:flex;flex-wrap:wrap;gap:10px}
+.qchips span{padding:11px 16px;border-radius:999px;background:#fff;border:1px solid var(--line);font-size:15px}
+.qchips span.hi{background:var(--teal);border-color:var(--teal);color:#fff}
+.mtext{margin:26px 0 0;max-width:620px;font-size:18px;line-height:1.65;color:#E7D9C8}
+/* acompanhamentos */
+.acomp{padding:150px 0 40px}
+.plans{display:grid;grid-template-columns:1fr 1.12fr 1fr;gap:22px;align-items:stretch}
+.plan{position:relative;border-radius:28px;background:#fff;border:1px solid var(--line);overflow:hidden;display:flex;flex-direction:column;transition:transform .5s cubic-bezier(.16,.8,.2,1),box-shadow .5s ease}
+.plan:hover{transform:translateY(-6px);box-shadow:0 26px 60px rgba(20,33,30,.1)}
+.plan .pimg2{height:230px;background:var(--img) center/cover no-repeat}
+.plan .ptx{padding:26px 28px 30px;display:flex;flex-direction:column;gap:10px;flex:1}
+.plan .mono{color:var(--teal)}
+.plan h3{font-size:28px;line-height:1.05}
+.plan p{margin:0;font-size:15px;line-height:1.55;color:var(--mut)}
+.plan ul{margin:6px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px;font-size:15px}
+.plan li{display:flex;gap:10px;align-items:center}
+.plan li::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--teal);flex:none}
+.plan>.ptx>a:last-child{margin-top:auto;padding-top:14px;color:var(--teal);font-size:14px;font-weight:500;text-decoration:none}
+.plan .btn{margin-top:auto;align-self:flex-start;color:#fff}
+.plan.star{background:var(--deep);border-color:var(--deep);color:#fff}
+.plan.star .pimg2{height:270px}
+.plan.star .mono{color:#F3C784}.plan.star p{color:#B9D9D1}.plan.star li::before{background:#F3C784}
+.plan.star .btn{background:#fff;color:var(--ink)}
+.badge{position:absolute;z-index:2;left:16px;top:16px;background:#F3C784;color:var(--deep)!important;padding:7px 10px;border-radius:8px}
+.badge.lt{background:rgba(255,255,255,.9)}
+.ainote{margin:26px 0 0;padding:18px 22px;border-radius:16px;background:var(--mint);color:var(--deep);font-size:15px;line-height:1.6}
+.plan .pl{color:var(--ink);font-weight:500}.plan.star .pl{color:#fff}
+.solo,.alem{margin-top:26px;display:grid;grid-template-columns:200px 1fr;gap:30px;align-items:start;padding:34px 38px;border-radius:26px}
+.solo{grid-template-columns:1fr 1.1fr;gap:56px;align-items:center;padding:46px 52px}.solo .sh h3{margin-top:14px}.solo p{margin:0!important;font-size:17px!important}
+.solo{background:var(--deep);color:#fff}.solo .tag{color:#F3C784}.solo h3,.alem h3{font-size:clamp(26px,2.6vw,38px);line-height:1.05}.solo .it{color:#F3C784}
+.solo p,.alem p{margin:12px 0 0;font-size:16px;line-height:1.65}.solo p{color:#B9D9D1}
+.alem{background:var(--mint);color:var(--deep);margin-top:60px}.alem .it{color:var(--teal)}
+.app{padding:110px 0 30px}
+.app .wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:64px;align-items:center}
+.app .apic{position:relative;border-radius:30px;overflow:hidden;aspect-ratio:4/5}
+.app .apic img{width:100%;height:100%;object-fit:cover;object-position:50% 35%}
+.app .apic .chip{position:absolute;left:18px;bottom:18px;display:inline-flex;align-items:center;gap:9px;padding:11px 16px;border-radius:999px;background:rgba(255,255,255,.94);color:var(--deep);font-size:14px;font-weight:500;box-shadow:0 8px 24px rgba(0,0,0,.12)}.app .apic .chip i{width:8px;height:8px;border-radius:50%;background:var(--teal)}
+.app h2{font-size:clamp(36px,4vw,62px);line-height:1;margin:16px 0 20px}.app h2 .it{color:var(--teal)}
+.app p{margin:0 0 14px;font-size:17px;line-height:1.65;color:var(--mut)}
+.feats{display:grid;grid-template-columns:1fr 1fr;column-gap:34px;margin-top:26px}
+.feats div{padding:14px 0 14px 22px;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:3px;position:relative}
+.feats div::before{content:"";position:absolute;left:0;top:21px;width:8px;height:8px;border-radius:50%;background:var(--teal)}
+.feats b{font-size:16px;font-weight:600;color:var(--deep)}.feats span{font-size:14.5px;line-height:1.45;color:var(--mut)}
+/* avaliações */
+.revs{padding:120px 0 30px}
+.rhead{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:40px}
+.revs h2{font-size:clamp(36px,4.2vw,66px);line-height:1;margin-top:16px}.revs h2 .it{color:var(--teal)}
+.gscore{display:flex;align-items:center;gap:16px;padding:18px 24px;border-radius:20px;background:#fff;border:1px solid var(--line)}
+.gscore b{font-size:48px;line-height:1;font-weight:600;color:var(--deep)}
+.gscore div{display:flex;flex-direction:column;gap:4px}.gscore span:not(.stars){font-size:14px;color:var(--mut)}
+.stars{color:#EAA337;letter-spacing:2px;font-size:18px}
+.rlay{display:grid;grid-template-columns:.9fr 2fr;gap:20px;align-items:stretch}
+.rsum{padding:28px;border-radius:24px;background:#fff;border:1px solid var(--line);display:flex;flex-direction:column;gap:22px}
+.rs-top{display:flex;gap:22px;align-items:center}
+.bars{flex:1;display:flex;flex-direction:column;gap:7px}
+.bars div{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--mut)}
+.bars i{flex:1;height:8px;border-radius:8px;background:#EEF0EE;overflow:hidden}.bars b{display:block;height:100%;background:#EAA337;border-radius:8px}
+.rs-score{display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center}
+.rs-score b{font-size:52px;line-height:1;font-weight:600;color:var(--deep)}.rs-score span:last-child{font-size:13px;color:var(--teal);max-width:120px}
+.hl3{list-style:none;margin:0;padding:18px 0 0;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:14px}
+.hl3 li{font-size:15px;line-height:1.5;color:var(--ink)}.hl3 b{font-weight:600}
+.rmq{display:flex;flex-direction:column;gap:16px;overflow:hidden;min-width:0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.rrow{overflow:hidden}.rtrack{display:flex;gap:16px;width:max-content;animation:rmq 90s linear infinite}
+.rrow.rev .rtrack{animation-direction:reverse;animation-duration:100s}
+.rmq:hover .rtrack{animation-play-state:paused}
+.rmq .rcard{width:340px;flex:none;padding:22px 24px;gap:10px}.rmq .rcard p{font-size:15.5px}
+@keyframes rmq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.rtrack{animation:none}.rrow{overflow-x:auto}}
+.rgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.rcard{margin:0;padding:28px;border-radius:24px;background:#fff;border:1px solid var(--line);display:flex;flex-direction:column;gap:14px}
+.rcard p{margin:0;font-size:17px;line-height:1.6;color:var(--ink)}
+.rcard cite{font-style:normal;color:var(--mut);margin-top:auto}
+.ractions{display:flex;flex-wrap:wrap;align-items:center;gap:22px;margin-top:30px}
+.ractions .btn{color:#fff}.ractions .lnk{color:var(--teal);padding:6px 2px}
+/* video + materials (ilustrativo) */
+.vsec{padding:150px 0 60px}
+.vhead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:20px;margin-bottom:40px}
+.vhead h2{font-size:clamp(40px,4.6vw,74px);line-height:.96;margin-top:16px}
+.vhead h2 .it{color:var(--teal)}
+.vhead p{margin:0;max-width:380px;font-size:16px;line-height:1.6;color:var(--mut)}
+.note{display:inline-flex;align-items:center;gap:8px;background:#FFF4DF;color:#8A5A12;border:1px solid #F3DDB2;border-radius:999px;padding:6px 12px}
+.player{position:relative;border-radius:32px;overflow:hidden;aspect-ratio:16/8.2;background:#0E3B35;cursor:pointer;box-shadow:0 40px 90px rgba(20,33,30,.18)}
+.player>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 32%;transition:transform 1.6s cubic-bezier(.16,.8,.2,1),filter .6s ease}
+.player:hover>img{transform:scale(1.04)}
+.player::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,59,53,.78) 0%,rgba(14,59,53,.25) 55%,rgba(14,59,53,.1) 100%)}
+.player .pt{position:absolute;left:44px;top:44px;z-index:2;color:#fff;max-width:440px}
+.player .pt h3{font-size:clamp(28px,3vw,46px);line-height:1;margin:14px 0 10px}
+.player .pt h3 .it{color:#F3C784}
+.player .pt p{margin:0;color:#D6ECE6;font-size:16px;line-height:1.55}
+.play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:3;width:96px;height:96px;border-radius:50%;border:0;cursor:pointer;background:rgba(255,255,255,.2);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);display:flex;align-items:center;justify-content:center;transition:transform .4s ease,background .4s ease}
+.play::before{content:"";position:absolute;inset:-12px;border-radius:50%;border:1px solid rgba(255,255,255,.45);animation:ring 2.4s ease-out infinite}
+@keyframes ring{from{transform:scale(.85);opacity:1}to{transform:scale(1.35);opacity:0}}
+.player:hover .play{transform:translate(-50%,-50%) scale(1.08);background:rgba(255,255,255,.32)}
+.pbar{position:absolute;left:24px;right:24px;bottom:24px;z-index:3;display:flex;align-items:center;gap:16px;padding:14px 18px}
+.pbar .track2{flex:1;height:4px;border-radius:4px;background:rgba(255,255,255,.25);overflow:hidden}
+.pbar .track2 i{display:block;height:4px;width:0;background:#fff;border-radius:4px}
+.pbar .mono{color:#fff;font-size:11px}
+.player.on .play{opacity:0;pointer-events:none}
+.player.on>img{filter:brightness(.55)}
+.player.on .pbar .track2 i{animation:prog 14s linear forwards}
+@keyframes prog{to{width:100%}}
+.player .msg{position:absolute;left:50%;top:50%;transform:translate(-50%,-40%);z-index:3;color:#fff;text-align:center;opacity:0;transition:opacity .6s ease,transform .8s ease;width:min(520px,86%)}
+.player .msg b{display:block;font-weight:500;font-size:clamp(22px,2.4vw,32px);letter-spacing:-.02em}
+.player .msg span{display:block;margin-top:10px;color:#D6ECE6;font-size:15px}
+.player.on .msg{opacity:1;transform:translate(-50%,-50%)}
+.player.on .pt{opacity:0}
+.pt{transition:opacity .5s ease}
+.reels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:22px}
+.reel{position:relative;border-radius:26px;overflow:hidden;aspect-ratio:9/13;cursor:pointer;background:var(--sand)}
+.reel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.16,.8,.2,1)}
+.reel:hover img{transform:scale(1.07)}
+.reel::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 45%,rgba(0,0,0,.7) 100%)}
+.reel .top{position:absolute;left:16px;top:16px;right:16px;z-index:2;display:flex;justify-content:space-between;align-items:center}
+.reel .top .glass{position:static;padding:7px 10px;font-size:11px}
+.reel .mini{width:46px;height:46px;border-radius:50%;background:rgba(255,255,255,.25);backdrop-filter:blur(10px);display:flex;align-items:center;justify-content:center;transition:transform .3s ease}
+.reel:hover .mini{transform:scale(1.1)}
+.reel .bt{position:absolute;left:20px;right:20px;bottom:20px;z-index:2;color:#fff}
+.reel .bt b{display:block;font-weight:500;font-size:22px;letter-spacing:-.02em;line-height:1.1}
+.reel .bt .mono{color:#E3D8C8;margin-top:8px;display:block}
+
+.mat{padding:150px 0 0}
+.matgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;align-items:stretch}
+.matgrid .doc{flex-direction:column;align-items:flex-start;padding:34px;gap:30px}
+.matgrid .sheet{width:150px;height:190px}
+.bookcard{position:relative;border-radius:32px;background:linear-gradient(135deg,#EFE6D6 0%,#E3D3BC 100%);overflow:hidden;display:grid;grid-template-columns:.95fr 1.05fr;align-items:center;gap:20px;padding:56px 48px;min-height:560px}
+.bookcard::before{content:"";position:absolute;inset:0;background:url('https://images.unsplash.com/photo-1621295693450-080546d2ec8e?auto=format&fit=crop&w=1400&q=60') center/cover;opacity:.16;mix-blend-mode:multiply}
+.stage3d{position:relative;perspective:1400px;display:flex;justify-content:center;z-index:2}
+.book{position:relative;width:250px;height:340px;transform-style:preserve-3d;transform:rotateY(-28deg) rotateX(6deg);transition:transform 1.2s cubic-bezier(.16,.8,.2,1);animation:bookf 6s ease-in-out infinite}
+@keyframes bookf{0%,100%{translate:0 0}50%{translate:0 -10px}}
+.bookcard:hover .book{transform:rotateY(-8deg) rotateX(2deg)}
+.book .cover{position:absolute;inset:0;border-radius:4px 14px 14px 4px;overflow:hidden;background:#0E3B35;box-shadow:24px 30px 50px rgba(40,25,10,.35);transform:translateZ(14px)}
+.book .cover img{width:100%;height:58%;object-fit:cover}
+.book .cover .ct{position:absolute;left:0;right:0;bottom:0;height:46%;background:#0E3B35;color:#fff;padding:18px 20px;display:flex;flex-direction:column;justify-content:space-between}
+.book .cover .ct b{font-weight:500;font-size:24px;line-height:1;letter-spacing:-.02em}
+.book .cover .ct b .it{color:#F3C784}
+.book .cover .ct span.mono{font-size:10px;color:#B9D9D1}
+.book .cover::after{content:"";position:absolute;left:10px;top:0;bottom:0;width:2px;background:rgba(255,255,255,.18)}
+.book .pages{position:absolute;top:6px;bottom:6px;right:-12px;width:26px;transform:rotateY(90deg) translateZ(1px);transform-origin:left;background:repeating-linear-gradient(90deg,#FBF7EF 0 2px,#E8E0D2 2px 3px);border-radius:0 4px 4px 0}
+.book .back{position:absolute;inset:0;border-radius:4px 14px 14px 4px;background:#0A2E29;transform:translateZ(-14px)}
+.bookcard .bt2{position:relative;z-index:2}
+.bookcard h3{font-size:clamp(34px,3.4vw,54px);line-height:.98;margin:16px 0 16px}
+.bookcard h3 .it{color:var(--teal)}
+.bookcard p{margin:0 0 22px;font-size:16px;line-height:1.6;color:#5C5246}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.pills span{background:rgba(255,255,255,.7);border:1px solid rgba(91,63,43,.15);border-radius:999px;padding:8px 14px;font-size:13px}
+.side{display:grid;grid-template-rows:1fr 1fr;gap:24px}
+.doc{position:relative;border-radius:28px;background:#fff;border:1px solid var(--line);padding:30px;overflow:hidden;display:flex;gap:24px;align-items:center;transition:transform .5s cubic-bezier(.16,.8,.2,1),box-shadow .5s ease}
+.doc:hover{transform:translateY(-6px);box-shadow:0 26px 60px rgba(20,33,30,.1)}
+.sheet{flex:none;width:118px;height:150px;border-radius:10px;background:#fff;box-shadow:0 14px 30px rgba(20,33,30,.14);border:1px solid var(--line);padding:14px;display:flex;flex-direction:column;gap:7px;transform:rotate(-5deg);transition:transform .6s ease}
+.doc:hover .sheet{transform:rotate(0)}
+.sheet i{display:block;height:6px;border-radius:3px;background:var(--line)}
+.sheet i.t{height:10px;width:70%;background:var(--teal)}
+.sheet i.s{width:55%}
+.sheet .ph2{height:44px;border-radius:6px;background:var(--img) center/cover}
+.doc h4{margin:10px 0 8px;font-size:22px;font-weight:500;letter-spacing:-.02em}
+.doc p{margin:0;font-size:15px;line-height:1.55;color:var(--mut)}
+.doc .mono{color:var(--teal)}
+@media (max-width:1000px){.reels{grid-template-columns:1fr 1fr}.reels .reel:nth-child(3){display:none}.matgrid{grid-template-columns:1fr}.player{aspect-ratio:4/5}.player .pt{left:24px;top:24px;right:24px}.vsec{padding:100px 0 40px}.mat{padding:100px 0 0}}
+
+/* desktop: fotos dela como banner */
+@media (min-width:1001px){
+.hero{padding:0;min-height:100vh;background:var(--deep)}
+.hero .fr{display:none}
+.hero .grid{display:flex;align-items:center;min-height:100vh}
+.hl{width:min(620px,46%);padding:120px 0 60px;color:#fff}
+.panel{position:absolute;top:0;right:0;bottom:0;width:64%;border-radius:0;transform:none!important;animation:bannerIn 1.6s cubic-bezier(.7,0,.2,1) 1.5s forwards;clip-path:inset(0 0 0 100%)}
+@keyframes bannerIn{to{clip-path:inset(0 0 0 0)}}
+.panel img:nth-child(1){object-position:50% 30%}
+.panel img:nth-child(2){object-position:50% 32%}
+.panel::after{background:linear-gradient(90deg,#0E3B35 0%,rgba(14,59,53,.82) 14%,rgba(14,59,53,.25) 42%,rgba(14,59,53,0) 62%),linear-gradient(0deg,rgba(14,59,53,.55) 0%,rgba(14,59,53,0) 30%)}
+.g1{left:auto;right:40px;bottom:40px;width:440px}
+.g2{right:40px;top:120px}
+.hl .tag{color:#9FE0CF}.hl .tag i{background:#9FE0CF;box-shadow:0 0 0 4px rgba(159,224,207,.2)}
+.sl p{color:#D3E6E0}
+.sl h1 .it,.sl h2 .it{color:#F3C784}
+.hl .btn{background:#fff;color:var(--ink)}.hl .btn:hover{background:var(--mint);color:var(--ink)}
+.hl .lnk{color:#fff}
+.ctl button span{background:rgba(255,255,255,.22)}.ctl button i{background:#F3C784}.ctl .mono{color:#B9D9D1}
+.stat{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.16);color:#fff}.stat .mono{color:#9FE0CF}
+.cue{color:#B9D9D1}.cue i{background:rgba(255,255,255,.2)}
+}
+@media (max-width:1000px){
+.nav{display:none}
+.wrap{padding:0 22px}
+.hero{padding:96px 0 30px}
+.hero .grid{grid-template-columns:1fr;gap:28px;min-height:0}
+.panel{height:62vh;order:-1}
+
+.stats{grid-template-columns:1fr 1fr}
+.cue{display:none}
+.ptext,.ztext{left:22px;right:22px}
+.chipsF{display:none}
+.wood .wrap,.about,.goal,.faq,.contact,.quem .wrap,.plans,.app .wrap,.solo,.alem,.rgrid{grid-template-columns:1fr;gap:40px}
+.rgrid{gap:14px}.rlay{grid-template-columns:1fr}.rmq .rcard{width:280px}.rhead{flex-direction:column;align-items:flex-start;gap:20px}.revs{padding:80px 0 20px}
+.solo,.alem{gap:14px;padding:28px 24px}.solo{gap:16px}.feats{grid-template-columns:1fr}.app{padding:90px 0 20px}
+.plans{gap:22px}.quem{padding:80px 0 10px}.acomp{padding:100px 0 30px}
+.goal .l{padding:36px 26px}
+.row{grid-template-columns:1fr;gap:4px}
+.steps{grid-template-columns:1fr}
+.sec{padding:100px 0}
+.wood{padding:110px 0}
+.contact .r{min-height:520px}
+.fr.hide-m{display:none}
+}
+@media (max-width:520px){.hd .btn{display:none}.sl h1,.sl h2{font-size:46px}.prev{bottom:auto;top:82px;left:50%;transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}#intro{display:none}.panel{clip-path:none}}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Karolaine Ribeiro · Nutricionista","description":"Nutrição clínica: emagrecimento e reeducação alimentar, obesidade, canetas emagrecedoras, pré e pós-bariátrica, lipedema, doenças crônicas, menopausa e saúde intestinal.","telephone":"+55 32 99964-9605","address":{"@type":"PostalAddress","streetAddress":"R. Padre José Maria Xavier, 123","addressLocality":"São João del Rei","addressRegion":"MG","postalCode":"36307-340","addressCountry":"BR"},"url":"https://karolaine.reinventar.dev","sameAs":["https://www.instagram.com/nutrikarolaineribeiro"]}</script>
+</head>
+<body>
+
+<div id="intro" aria-hidden="true"><div><img src="img/logo-kr.webp" alt=""><span><b>Karolaine Ribeiro</b><small class="mono">Nutrição clínica</small></span></div></div>
+<div class="bar" id="bar" aria-hidden="true"></div>
+
+<header class="hd"><div class="in">
+<a class="brand" href="#inicio" aria-label="Karolaine Ribeiro, início"><img src="img/logo-kr.webp" alt="Logo Karolaine Ribeiro Nutrição Clínica"><span><b>Karolaine Ribeiro</b><span class="mono">Nutricionista · CRN-9 23955</span></span></a>
+<nav class="nav" aria-label="Seções"><a href="#prato">Filosofia</a><a href="#acomp">Acompanhamentos</a><a href="#serv">Serviços</a><a href="#avaliacoes">Avaliações</a><a href="#sobre">Sobre</a><a href="#duvidas">Dúvidas</a><a href="#contato">Contato</a></nav>
+<a class="btn" href="https://wa.me/5532999649605">Agendar consulta</a>
+</div></header>
+
+<div class="prev mono" aria-hidden="true">Prévia para aprovação · Reinventar</div>
+
+<main>
+<section class="hero" id="inicio" aria-label="Destaques">
+<div class="fr" data-f="1" style="--img:url('https://images.unsplash.com/photo-1615485290382-441e4d049cb5?auto=format&fit=crop&w=520&h=520&q=75');width:190px;height:190px;left:41%;top:9%"></div>
+<div class="fr hide-m" data-f="2" style="--img:url('https://images.unsplash.com/photo-1591495746097-8a92864d5c1f?auto=format&fit=crop&w=400&h=400&crop=focalpoint&fp-x=.5&fp-y=.5&fp-z=1.5&q=75');width:130px;height:130px;left:2%;top:13%"></div>
+<div class="fr hide-m" data-f="3" style="--img:url('https://images.unsplash.com/photo-1587049203042-e04a3c16f4cc?auto=format&fit=crop&w=520&h=520&q=75');width:220px;height:220px;left:36%;bottom:4%"></div>
+<div class="fr hide-m" data-f="4" style="--img:url('https://images.unsplash.com/photo-1573066778058-03dbee2c5a0c?auto=format&fit=crop&w=420&h=420&crop=focalpoint&fp-x=.42&fp-y=.5&fp-z=1.5&q=75');width:140px;height:140px;left:-1%;bottom:16%"></div>
+<div class="wrap">
+<div class="grid">
+<div class="hl">
+<div class="slides">
+<div class="sl on">
+<span class="tag mono"><i></i>Nutrição clínica · CRN-9 23955</span>
+<h1>Emagrecer com <span class="it">leveza</span>. Cuidar com ciência.</h1>
+<p>Uma alimentação possível e equilibrada, que cabe na sua vida real, para cuidar da saúde e da estética sem deixar de viver.</p>
+</div>
+<div class="sl">
+<span class="tag mono"><i></i>Quem cuida de você</span>
+<h2>Escuta, empatia e resultado que <span class="it">fica</span>.</h2>
+<p>Nutricionista pela UFLA e pós-graduada em Obesidade e Síndrome Metabólica. Atendo de adolescentes a idosos, homens e mulheres.</p>
+</div>
+<div class="sl">
+<span class="tag mono"><i></i>Presencial e online</span>
+<h2>Do consultório no Centro para o <span class="it">mundo</span>.</h2>
+<p>Atendimento em São João del Rei e online, com o mesmo cuidado em cada retorno.</p>
+</div>
+</div>
+<div class="acts">
+<a class="btn" href="https://wa.me/5532999649605">Agendar pelo WhatsApp <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+<a class="lnk" href="#prato">Conhecer o método</a>
+</div>
+<div class="ctl"><button type="button" data-go="0" aria-label="Destaque 1"><span><i></i></span></button><button type="button" data-go="1" aria-label="Destaque 2"><span><i></i></span></button><button type="button" data-go="2" aria-label="Destaque 3"><span><i></i></span></button><span class="mono"><span id="num">01</span> / 03</span></div>
+<div class="stats">
+<div class="stat"><span class="mono">Atendimento</span><b>Presencial e online</b></div>
+<div class="stat"><span class="mono">Especialidade</span><b>Emagrecimento</b></div>
+<div class="stat"><span class="mono">Formação</span><b>UFLA · Pós IPGS</b></div>
+</div>
+</div>
+<div class="panel" id="panel">
+<img class="on hmove" src="img/k-corredor.webp" alt="Karolaine Ribeiro no corredor do consultório" data-s="0">
+<div class="glass g2"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>Registro CRN-9 23955</div>
+<div class="glass g1"><div class="who"><img src="img/logo-kr.webp" alt=""><div><b>Karolaine Ribeiro</b><span class="mono">Nutrição clínica · São João del Rei</span></div></div><div class="live"><i></i>Agenda aberta</div></div>
+</div>
+</div>
+</div>
+<div class="cue mono" aria-hidden="true"><i></i>Role para explorar</div>
+</section>
+
+<div class="strip" aria-hidden="true"><div>
+<span><span class="it">Lipedema</span></span><span class="d"></span><span>Emagrecimento <span class="it">saudável</span></span><span class="d"></span><span>Tratamento da <span class="it">obesidade</span></span><span class="d"></span><span>Canetas <span class="it">emagrecedoras</span></span><span class="d"></span><span>Pré e pós-<span class="it">bariátrica</span></span><span class="d"></span><span>Emagrecimento na <span class="it">menopausa</span></span><span class="d"></span><span>Saúde <span class="it">intestinal</span></span><span class="d"></span>
+<span><span class="it">Lipedema</span></span><span class="d"></span><span>Emagrecimento <span class="it">saudável</span></span><span class="d"></span><span>Tratamento da <span class="it">obesidade</span></span><span class="d"></span><span>Canetas <span class="it">emagrecedoras</span></span><span class="d"></span><span>Pré e pós-<span class="it">bariátrica</span></span><span class="d"></span><span>Emagrecimento na <span class="it">menopausa</span></span><span class="d"></span><span>Saúde <span class="it">intestinal</span></span><span class="d"></span>
+</div></div>
+
+<section class="quem" id="para-quem" aria-label="Para quem é o acompanhamento">
+<div class="wrap">
+<div class="rv"><span class="tag mono"><i></i>Para quem é</span><h2>Um acompanhamento para <span class="it">cada fase</span> da vida.</h2></div>
+<div class="rv d1"><p>Atendo de adolescentes a idosos, homens e mulheres, principalmente mulheres que querem emagrecer e cuidar da saúde sem abrir mão da vida que têm.</p>
+<div class="qchips"><span>Adolescentes</span><span>Adultos</span><span>Idosos</span><span>Homens</span><span class="hi">Principalmente mulheres</span></div></div>
+</div>
+</section>
+
+<section class="scene" id="prato" aria-label="Filosofia">
+<div class="stick">
+<div class="zlabel" id="plabel"><span class="tag mono"><i></i>Filosofia</span><h2 style="margin-top:14px">Comida de verdade, <span class="it">sem</span> restrições desnecessárias.</h2></div>
+<div class="zimg warm" id="pimg"><img id="ppic" src="img/filosofia-prato.webp" alt="Prato de comida de verdade: arroz, feijão, frango, legumes e salada" style="object-position:50% 64%"></div>
+<div class="ztext" id="ptext">
+<span class="tag mono"><i></i>Filosofia</span>
+<h2>Uma nova alimentação que vira <span class="it">estilo de vida</span>.</h2>
+<p>Meu maior compromisso é te ajudar a transformar a sua nova alimentação em um estilo de vida que caiba na sua vida real, construindo com você cada passo desta jornada. Alimentação possível, equilibrada, que permite cuidar da saúde e do estético sem deixar de viver.</p>
+</div>
+<div class="chipsF" id="chipsF">
+<div class="glass"><i></i>Alimentação possível</div>
+<div class="glass"><i></i>Equilibrada</div>
+<div class="glass"><i></i>Saúde e estética sem deixar de viver</div>
+</div>
+</div>
+</section>
+
+<section class="scene" id="zoom" aria-label="Acompanhamento por 90 dias">
+<div class="stick">
+<div class="zlabel" id="zlabel"><span class="tag mono"><i></i>Programa</span><h2 style="margin-top:14px">Acompanhamento <span class="it">por 90 dias</span></h2></div>
+<div class="zimg" id="zimg"><img src="img/food-frutas-hd.webp" alt="Mesa de café da manhã com frutas, iogurte e chá" id="zpic" decoding="async" style="object-position:50% 50%"></div>
+<div class="ztext" id="ztext">
+<span class="tag mono"><i></i>O mais escolhido · 90 dias</span>
+<h2>Três meses para criar hábitos que <span class="it">ficam</span>.</h2>
+<p>Estou mais próxima de você, com ajustes ilimitados e acompanhamento semanal para acompanhar seus hábitos e manter a motivação.</p>
+<a class="btn lt" href="https://wa.me/5532999649605?text=Ol%C3%A1%2C%20Karolaine!%20Quero%20saber%20sobre%20o%20acompanhamento%20por%2090%20dias.">Quero saber mais <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+</div>
+</div>
+</section>
+
+<section class="acomp" id="acomp" aria-label="Acompanhamentos">
+<div class="wrap">
+<div class="vhead"><div><span class="tag mono rv"><i></i>Acompanhamentos</span><h2 class="rv">Escolha o tempo do <span class="it">seu cuidado</span>.</h2></div>
+<p class="rv d1">Varia de acordo com a sua necessidade, seus objetivos e o nível de acompanhamento que você precisa ou deseja.</p></div>
+<div class="plans">
+<article class="plan rv"><div class="pimg2" style="--img:url('img/k-84.webp');background-position:50% 55%"></div><div class="ptx"><span class="mono">30 dias · 1 consulta</span><h3>Direcionamento nutricional inicial</h3><p class="pl">Porta de entrada para os primeiros resultados.</p><p>Para quem busca avaliação nutricional inicial e um planejamento alimentar individualizado, precisa de orientações pontuais ou quer começar o cuidado sem um compromisso prolongado. Também é uma opção para quem já tem autonomia e não precisa de monitoramento frequente.</p><a href="https://wa.me/5532999649605?text=Ol%C3%A1%2C%20Karolaine!%20Quero%20saber%20sobre%20o%20acompanhamento%20de%2030%20dias.">Saber mais →</a></div></article>
+<article class="plan star rv d1"><span class="badge mono">Mais escolhido</span><div class="pimg2" style="--img:url('img/k-modelos.webp');background-position:50% 30%"></div><div class="ptx"><span class="mono">90 dias · 3 consultas</span><h3>Acompanhamento e construção de hábitos</h3><p>Para quem deseja desenvolver novos hábitos alimentares com leveza e precisa de suporte mais próximo para colocar as orientações em prática e acompanhar sua evolução.</p><ul><li>Check-ins semanais pelo LiveClin</li><li>Ajustes contínuos</li><li>Plano completo no aplicativo</li><li>Suporte pelo WhatsApp</li></ul><a class="btn" href="https://wa.me/5532999649605?text=Ol%C3%A1%2C%20Karolaine!%20Quero%20saber%20sobre%20o%20acompanhamento%20de%2090%20dias.">Quero começar</a></div></article>
+<article class="plan rv d2"><span class="badge mono lt">Programa completo</span><div class="pimg2" style="--img:url('img/k-notebook.webp');background-position:50% 40%"></div><div class="ptx"><span class="mono">180 dias · 6 consultas</span><h3>Acompanhamento contínuo</h3><p class="pl">Para quem busca resultados sustentáveis.</p><p>Um cuidado nutricional mais prolongado, com reavaliações e adaptações ao longo do tempo. Ideal para quem precisa de mais suporte para implementar mudanças, superar dificuldades e consolidar novos hábitos.</p><ul><li>Check-ins semanais pelo LiveClin</li><li>Reavaliações ao longo do processo</li><li>Plano completo no aplicativo</li><li>Suporte pelo WhatsApp</li></ul><a href="https://wa.me/5532999649605?text=Ol%C3%A1%2C%20Karolaine!%20Quero%20saber%20sobre%20o%20acompanhamento%20de%20180%20dias.">Saber mais →</a></div></article>
+</div>
+<div class="solo rv"><div class="sh"><span class="tag mono"><i></i>Acompanhamentos de 90 e 180 dias</span><h3>Você não fica sozinha <span class="it">entre as consultas</span>.</h3></div><p>Além do suporte pelo WhatsApp, nos acompanhamentos de 90 e 180 dias usamos o LiveClin para acompanhar sua evolução toda semana, com check-ins sobre hábitos, dificuldades e resultados. Assim, ajusto as estratégias ao longo do processo, sem esperar a próxima consulta.</p></div>
+</div>
+</section>
+
+<section class="app" id="app" aria-label="Aplicativo exclusivo">
+<div class="wrap">
+<div class="apic rv"><img src="img/k-celular.webp" alt="Karolaine Ribeiro usando o celular no consultório"><span class="chip"><i></i>Plano completo no app em até 24h</span></div>
+<div>
+<span class="tag mono rv"><i></i>Aplicativo exclusivo</span>
+<h2 class="rv">É o nosso <span class="it">ponto de encontro</span>.</h2>
+<p class="rv d1">Seu plano é construído junto com você: cada alimento, horário e refeição, alinhados ao seu paladar, à sua rotina e às suas necessidades, sem alimentos mirabolantes. Você já sai da consulta sabendo por onde começar.</p>
+<p class="rv d1">Em até 24 horas, o plano completo chega no aplicativo, com quantidades, substituições e orientações individualizadas. Um espaço exclusivo para as minhas pacientes.</p>
+<div class="feats rv d2">
+<div><b>Seu plano alimentar</b><span>Refeições, quantidades e orientações sempre à mão.</span></div>
+<div><b>Substituições</b><span>Alternativas para variar sem sair do planejamento e sem enjoar.</span></div>
+<div><b>Lista de compras</b><span>Personalizada de acordo com o seu cardápio.</span></div>
+<div><b>Avaliações físicas</b><span>Acompanhe seus resultados e sua evolução.</span></div>
+<div><b>Metas e combinados</b><span>Os objetivos e estratégias definidos em cada consulta.</span></div>
+<div><b>Lembretes</b><span>Notificações para manter o foco nos cuidados.</span></div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="scene" id="serv" aria-label="Serviços">
+<div class="stick">
+<div class="wrap" style="width:100%"><div class="shead"><div><span class="tag mono"><i></i>Serviços</span><h2>Cuidado clínico para <span class="it">cada objetivo</span>.</h2></div><div class="count"><b id="sn">01</b> / 08</div></div></div>
+<div class="track" id="track">
+<article class="card" style="--img:url('https://images.pexels.com/photos/4672470/pexels-photo-4672470.jpeg?auto=compress&cs=tinysrgb&w=900');--pos:50% 50%"><div class="ph"><span class="mono">01</span></div><div class="tx"><h3>Lipedema</h3><p>Estratégia alimentar para aliviar sintomas e apoiar o tratamento do lipedema.</p><a href="https://wa.me/5532999649605?text=Ol%C3%A1%2C%20Karolaine%21%20Quero%20saber%20sobre%20lipedema.">Agendar →</a></div></article>
+<article class="card" style="--img:url('img/filosofia-prato.webp');--pos:50% 62%"><div class="ph"><span class="mono">02</span></div><div class="tx"><h3>Emagrecimento e reeducação alimentar</h3><p>Para quem quer perder poucos quilos e ajustar o corpo, e para quem precisa de uma perda maior, como 20 kg ou mais. Sempre com comida de verdade.</p><a href="https://wa.me/5532999649605?text=Ol%C3%A1%2C%20Karolaine%21%20Quero%20saber%20sobre%20emagrecimento%20e%20reeduca%C3%A7%C3%A3o%20alimentar.">Agendar →</a></div></article>
+<article class="card" style="--img:url('https://images.pexels.com/photos/12599543/pexels-photo-12599543.jpeg?auto=compress&cs=tinysrgb&w=900');--pos:50% 40%"><div class="ph"><span class="mono">03</span></div><div class="tx"><h3>Tratamento da obesidade</h3><p>Acompanhamento especializado em obesidade e síndrome metabólica, sem julgamentos.</p><a href="https://wa.me/5532999649605?text=Ol%C3%A1%2C%20Karolaine%21%20Quero%20saber%20sobre%20tratamento%20da%20obesidade.">Agendar →</a></div></article>
+<article class="card" style="--img:url('https://images.pexels.com/photos/7653692/pexels-photo-7653692.jpeg?auto=compress&cs=tinysrgb&w=900');--pos:50% 45%"><div class="ph"><span class="mono">04</span></div><div class="tx"><h3>Tratamento medicamentoso para emagrecer</h3><p>Acompanhamento nutricional durante o uso das canetas emagrecedoras: ingestão de proteína, preservação da massa muscular e adequação nutricional, ajudando a reduzir efeitos colaterais e a evitar o efeito rebote.</p><a href="https://wa.me/5532999649605?text=Ol%C3%A1%2C%20Karolaine%21%20Quero%20saber%20sobre%20acompanhamento%20durante%20o%20tratamento%20medicamentoso%20para%20emagrecer.">Agendar →</a></div></article>
+<article class="card" style="--img:url('img/food-sanduiche.webp');--pos:50% 55%"><div class="ph"><span class="mono">05</span></div><div class="tx"><h3>Pré e pós-bariátrica</h3><p>Preparo nutricional para a cirurgia e suporte em cada fase da adaptação.</p><a href="https://wa.me/5532999649605?text=Ol%C3%A1%2C%20Karolaine%21%20Quero%20saber%20sobre%20pr%C3%A9%20e%20p%C3%B3s-bari%C3%A1trica.">Agendar →</a></div></article>
+<article class="card" style="--img:url('https://images.pexels.com/photos/6823480/pexels-photo-6823480.jpeg?auto=compress&cs=tinysrgb&w=900');--pos:50% 50%"><div class="ph"><span class="mono">06</span></div><div class="tx"><h3>Doenças crônicas</h3><p>Diabetes, hipertensão e colesterol: alimentação para melhorar exames e saúde.</p><a href="https://wa.me/5532999649605?text=Ol%C3%A1%2C%20Karolaine%21%20Quero%20saber%20sobre%20tratamento%20de%20doen%C3%A7as%20cr%C3%B4nicas.">Agendar →</a></div></article>
+<article class="card" style="--img:url('https://images.pexels.com/photos/7500425/pexels-photo-7500425.jpeg?auto=compress&cs=tinysrgb&w=900');--pos:50% 30%"><div class="ph"><span class="mono">07</span></div><div class="tx"><h3>Emagrecimento na menopausa</h3><p>Cuidado nutricional para as mudanças do corpo nessa fase, com leveza.</p><a href="https://wa.me/5532999649605?text=Ol%C3%A1%2C%20Karolaine%21%20Quero%20saber%20sobre%20emagrecimento%20na%20menopausa.">Agendar →</a></div></article>
+<article class="card" style="--img:url('https://images.pexels.com/photos/7298897/pexels-photo-7298897.jpeg?auto=compress&cs=tinysrgb&w=900');--pos:50% 50%"><div class="ph"><span class="mono">08</span></div><div class="tx"><h3>Saúde intestinal</h3><p>Alimentação para um intestino que funciona bem e reflete em todo o corpo.</p><a href="https://wa.me/5532999649605?text=Ol%C3%A1%2C%20Karolaine%21%20Quero%20saber%20sobre%20sa%C3%BAde%20intestinal.">Agendar →</a></div></article>
+</div>
+</div>
+</section>
+
+
+<section class="vsec" id="videos" aria-label="Vídeos">
+<div class="wrap">
+<div class="vhead">
+<div><span class="tag mono rv"><i></i>Conteúdos em vídeo</span><h2 class="rv">Prazer, eu sou a <span class="it">Karolaine Ribeiro</span>.</h2></div>
+<div class="rv d1"><p>Conheça o meu jeito de cuidar antes mesmo da primeira consulta, com dicas práticas para uma alimentação que cabe na sua rotina.</p></div>
+</div>
+<div class="player rv" id="player" role="button" tabindex="0" aria-label="Assistir ao vídeo de apresentação da Karolaine">
+<img src="video/apresentacao-capa.webp" alt="Karolaine Ribeiro em frente à igreja de São Francisco, em São João del Rei" style="object-position:50% 40%">
+<div class="pt"><span class="tag mono" style="color:#9FE0CF"><i style="background:#9FE0CF"></i>Vídeo de apresentação</span><h3>Conheça a sua <span class="it">nutri</span>.</h3><p>Um minuto para você conhecer o meu jeito de cuidar.</p></div>
+<button class="play" type="button" tabindex="-1" aria-hidden="true"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M8 5.5v13l11-6.5z"/></svg></button>
+<div class="glass pbar"><span class="mono">0:45</span><span class="track2"><i></i></span><span class="mono">Vídeo de apresentação</span></div>
+</div>
+<div class="reels">
+<div class="reel rv"><img src='https://images.unsplash.com/photo-1467453678174-768ec283a940?auto=format&fit=crop&w=700&h=1000&q=70' alt="Café da manhã saudável"><div class="top"><span class="glass mono">Vídeo curto</span><span class="mini"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="#fff"><path d="M8 5.5v13l11-6.5z"/></svg></span></div><div class="bt"><b>3 cafés da manhã práticos para a semana</b><span class="mono">Receitas · Exemplo</span></div></div>
+<div class="reel rv d1"><img src="img/karolaine-cafe.webp" alt="Karolaine Ribeiro tomando café" style="object-position:48% 30%"><div class="top"><span class="glass mono">Vídeo curto</span><span class="mini"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="#fff"><path d="M8 5.5v13l11-6.5z"/></svg></span></div><div class="bt"><b>Mitos do emagrecimento que atrapalham você</b><span class="mono">Dicas · Exemplo</span></div></div>
+<div class="reel rv d2"><img src='https://images.unsplash.com/photo-1623428187969-5da2dcea5ebf?auto=format&fit=crop&w=700&h=1000&q=70' alt="Bowl de salada"><div class="top"><span class="glass mono">Vídeo curto</span><span class="mini"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="#fff"><path d="M8 5.5v13l11-6.5z"/></svg></span></div><div class="bt"><b>Montando uma marmita equilibrada</b><span class="mono">Rotina · Exemplo</span></div></div>
+</div>
+</div>
+</section>
+<section class="wood" aria-label="Filosofia">
+<div class="tex" id="tex" aria-hidden="true"></div>
+<div class="wrap">
+<div class="rv">
+<span class="tag mono" style="color:#F3C784"><i style="background:#F3C784;box-shadow:0 0 0 4px rgba(243,199,132,.2)"></i>Manifesto</span>
+<blockquote style="margin-top:26px">Emagrecer não precisa abrir mão de <span class="it">momentos especiais</span>.</blockquote>
+<p class="mtext">Nem viver contando calorias ou sentir culpa toda vez que algo sai do planejado. Existem dias corridos, encontros, comemorações, dificuldades e recomeços. E é justamente nessa vida real que o cuidado nutricional e o emagrecimento precisam acontecer.</p>
+<cite class="mono">Karolaine Ribeiro · Nutricionista</cite>
+</div>
+<div class="wpic rv d1"><img id="wimg" src="img/filosofia-torrada.webp" alt="Torradas com banana, ovos mexidos e abacate" style="object-position:50% 52%"><div class="glass"><span style="width:8px;height:8px;border-radius:50%;background:#F3C784"></span>Vida real, sem culpa</div></div>
+</div>
+</section>
+
+
+<section class="revs" id="avaliacoes" aria-label="Avaliações no Google">
+<div class="wrap">
+<div class="rhead">
+<div><span class="tag mono rv"><i></i>Avaliações</span><h2 class="rv">O que dizem as <span class="it">pacientes</span>.</h2></div>
+
+</div>
+<div class="rlay">
+<div class="rsum rv">
+<div class="rs-top"><div class="bars"><div><span>5</span><i><b style="width:100%"></b></i></div><div><span>4</span><i><b style="width:2%"></b></i></div><div><span>3</span><i><b style="width:2%"></b></i></div><div><span>2</span><i><b style="width:2%"></b></i></div><div><span>1</span><i><b style="width:2%"></b></i></div></div>
+<div class="rs-score"><b>5,0</b><span class="stars" aria-hidden="true">★★★★★</span><span>60 avaliações no Google</span></div></div>
+<ul class="hl3"><li>“Me ajudou a enxergar a <b>dieta</b> numa outra <b>visão</b>.”</li><li>“Já faz mais de um ano de acompanhamento e não troco de <b>profissional</b>.”</li><li>“Hoje tenho uma nova <b>visão</b> da <b>alimentação</b> que levarei pra toda <b>vida</b>.”</li></ul>
+</div>
+<div class="rmq" aria-label="Avaliações de pacientes no Google">
+<div class="rrow"><div class="rtrack"><blockquote class="rcard"><span class="stars" aria-hidden="true">★★★★★</span><p>Profissional muito competente, gentil e solícita, que está sempre se capacitando. Inclui nas dietas algo prazeroso, atende com escuta ativa e acompanha semanalmente o processo.</p><cite class="mono">Avaliação no Google</cite></blockquote><blockquote class="rcard"><span class="stars" aria-hidden="true">★★★★★</span><p>O seu diferencial é a atenção que ela dá tanto presencial quanto online e o suporte com dicas práticas. Para mim, que sou intolerante à lactose, fez toda a diferença.</p><cite class="mono">Avaliação no Google</cite></blockquote><blockquote class="rcard"><span class="stars" aria-hidden="true">★★★★★</span><p>Uma profissional atenciosa, humana e sempre pronta a nos receber da melhor forma possível. Um trabalho feito com amor e dedicação!</p><cite class="mono">Avaliação no Google</cite></blockquote><blockquote class="rcard"><span class="stars" aria-hidden="true">★★★★★</span><p>Estou me sentindo muito bem, aprendendo a reeducar a minha alimentação. A Karolaine é muito atenciosa, está sempre perguntando como estou. Ela realmente se preocupa.</p><cite class="mono">Avaliação no Google</cite></blockquote><blockquote class="rcard"><span class="stars" aria-hidden="true">★★★★★</span><p>Ela te dá suporte todo o tempo, é compreensiva, humana, sabe entender as fases da vida e seus altos e baixos e, através da alimentação, te conduz em busca de novos hábitos.</p><cite class="mono">Avaliação no Google</cite></blockquote><blockquote class="rcard"><span class="stars" aria-hidden="true">★★★★★</span><p>Acompanhou de perto todas as minhas dificuldades para me adaptar à alimentação. Sempre se mostrou disponível, paciente e acolhedora, o que fez toda a diferença no processo.</p><cite class="mono">Avaliação no Google</cite></blockquote><blockquote class="rcard"><span class="stars" aria-hidden="true">★★★★★</span><p>No processo, além de me conhecer melhor, aprendi que comer saudável dá sim para ser gostoso e prazeroso.</p><cite class="mono">Avaliação no Google</cite></blockquote><blockquote class="rcard"><span class="stars" aria-hidden="true">★★★★★</span><p>Minha relação com a alimentação mudou completamente. Ela sempre foi muito atenciosa e comprometida em responder todas as minhas dúvidas. Os planos são realistas, nada muito restritivo.</p><cite class="mono">Avaliação no Google</cite></blockquote><blockquote class="rcard"><span class="stars" aria-hidden="true">★★★★★</span><p>Me senti acolhida desde a primeira consulta. O plano alimentar é adaptado de acordo com a minha rotina, fácil de seguir.</p><cite class="mono">Avaliação no Google</cite></blockquote><blockquote class="rcard" aria-hidden="true"><span class="stars" aria-hidden="true">★★★★★</span><p>Profissional muito competente, gentil e solícita, que está sempre se capacitando. Inclui nas dietas algo prazeroso, atende com escuta ativa e acompanha semanalmente o processo.</p><cite class="mono">Avaliação no Google</cite></blockquote><blockquote class="rcard" aria-hidden="true"><span class="stars" aria-hidden="true">★★★★★</span><p>O seu diferencial é a atenção que ela dá tanto presencial quanto online e o suporte com dicas práticas. Para mim, que sou intolerante à lactose, fez toda a diferença.</p><cite class="mono">Avaliação no Google</cite></blockquote><blockquote class="rcard" aria-hidden="true"><span class="stars" aria-hidden="true">★★★★★</span><p>Uma profissional atenciosa, humana e sempre pronta a nos receber da melhor forma possível. Um trabalho feito com amor e dedicação!</p><cite class="mono">Avaliação no Google</cite></blockquote><blockquote class="rcard" aria-hidden="true"><span class="stars" aria-hidden="true">★★★★★</span><p>Estou me sentindo muito bem, aprendendo a reeducar a minha alimentação. A Karolaine é muito atenciosa, está sempre perguntando como estou. Ela realmente se preocupa.</p><cite class="mono">Avaliação no Google</cite></blockquote><blockquote class="rcard" aria-hidden="true"><span class="stars" aria-hidden="true">★★★★★</span><p>Ela te dá suporte todo o tempo, é compreensiva, humana, sabe entender as fases da vida e seus altos e baixos e, através da alimentação, te conduz em busca de novos hábitos.</p><cite class="mono">Avaliação no Google</cite></blockquote><blockquote class="rcard" aria-hidden="true"><span class="stars" aria-hidden="true">★★★★★</span><p>Acompanhou de perto todas as minhas dificuldades para me adaptar à alimentação. Sempre se mostrou disponível, paciente e acolhedora, o que fez toda a diferença no processo.</p><cite class="mono">Avaliação no Google</cite></blockquote><blockquote class="rcard" aria-hidden="true"><span class="stars" aria-hidden="true">★★★★★</span><p>No processo, além de me conhecer melhor, aprendi que comer saudável dá sim para ser gostoso e prazeroso.</p><cite class="mono">Avaliação no Google</cite></blockquote><blockquote class="rcard" aria-hidden="true"><span class="stars" aria-hidden="true">★★★★★</span><p>Minha relação com a alimentação mudou completamente. Ela sempre foi muito atenciosa e comprometida em responder todas as minhas dúvidas. Os planos são realistas, nada muito restritivo.</p><cite class="mono">Avaliação no Google</cite></blockquote><blockquote class="rcard" aria-hidden="true"><span class="stars" aria-hidden="true">★★★★★</span><p>Me senti acolhida desde a primeira consulta. O plano alimentar é adaptado de acordo com a minha rotina, fácil de seguir.</p><cite class="mono">Avaliação no Google</cite></blockquote></div></div>
+<div class="rrow rev"><div class="rtrack"><blockquote class="rcard"><span class="stars" aria-hidden="true">★★★★★</span><p>Melhor nutricionista que já tive! Olha com cuidado sua rotina e passa uma dieta realista, que conseguimos seguir sem passar fome.</p><cite class="mono">Avaliação no Google</cite></blockquote><blockquote class="rcard"><span class="stars" aria-hidden="true">★★★★★</span><p>Cuidar da alimentação sempre foi difícil para mim, mas com a Karol esse processo tem sido leve, acolhedor e transformador. Estou aprendendo a gostar de novos alimentos.</p><cite class="mono">Avaliação no Google</cite></blockquote><blockquote class="rcard"><span class="stars" aria-hidden="true">★★★★★</span><p>Atendimento humanizado e personalizado de acordo com minhas demandas. Consultas com escuta atenta e um plano alimentar adequado à minha realidade.</p><cite class="mono">Avaliação no Google</cite></blockquote><blockquote class="rcard"><span class="stars" aria-hidden="true">★★★★★</span><p>Foi minha primeira vez indo a uma nutricionista e eu não poderia ter tido uma experiência melhor. A Karol é super atenciosa e passa muita segurança.</p><cite class="mono">Avaliação no Google</cite></blockquote><blockquote class="rcard"><span class="stars" aria-hidden="true">★★★★★</span><p>Atenciosa, carinhosa e muito competente. Me ajudou e ajuda a enxergar a dieta numa outra visão. É leve e saudável!</p><cite class="mono">Avaliação no Google</cite></blockquote><blockquote class="rcard"><span class="stars" aria-hidden="true">★★★★★</span><p>Fiz acompanhamento de 3 meses: cuidadosa, atenciosa e acolhedora. Aprender a comer bem foi muito mais prazeroso do que eu imaginava.</p><cite class="mono">Avaliação no Google</cite></blockquote><blockquote class="rcard"><span class="stars" aria-hidden="true">★★★★★</span><p>Além das consultas, a nutri disponibiliza um app em que é possível acompanhar a dieta, registrar por fotos e ver a evolução.</p><cite class="mono">Avaliação no Google</cite></blockquote><blockquote class="rcard"><span class="stars" aria-hidden="true">★★★★★</span><p>Nunca fui em uma nutri que adaptasse tão bem a alimentação à minha rotina. Além de ser uma pessoa maravilhosa, é uma profissional incrível!</p><cite class="mono">Avaliação no Google</cite></blockquote><blockquote class="rcard"><span class="stars" aria-hidden="true">★★★★★</span><p>Tenho intolerância à lactose e ela lidou com isso de forma incrível, adaptando minha alimentação sem dificuldade. Atendimento humanizado e escuta com atenção.</p><cite class="mono">Avaliação no Google</cite></blockquote><blockquote class="rcard" aria-hidden="true"><span class="stars" aria-hidden="true">★★★★★</span><p>Melhor nutricionista que já tive! Olha com cuidado sua rotina e passa uma dieta realista, que conseguimos seguir sem passar fome.</p><cite class="mono">Avaliação no Google</cite></blockquote><blockquote class="rcard" aria-hidden="true"><span class="stars" aria-hidden="true">★★★★★</span><p>Cuidar da alimentação sempre foi difícil para mim, mas com a Karol esse processo tem sido leve, acolhedor e transformador. Estou aprendendo a gostar de novos alimentos.</p><cite class="mono">Avaliação no Google</cite></blockquote><blockquote class="rcard" aria-hidden="true"><span class="stars" aria-hidden="true">★★★★★</span><p>Atendimento humanizado e personalizado de acordo com minhas demandas. Consultas com escuta atenta e um plano alimentar adequado à minha realidade.</p><cite class="mono">Avaliação no Google</cite></blockquote><blockquote class="rcard" aria-hidden="true"><span class="stars" aria-hidden="true">★★★★★</span><p>Foi minha primeira vez indo a uma nutricionista e eu não poderia ter tido uma experiência melhor. A Karol é super atenciosa e passa muita segurança.</p><cite class="mono">Avaliação no Google</cite></blockquote><blockquote class="rcard" aria-hidden="true"><span class="stars" aria-hidden="true">★★★★★</span><p>Atenciosa, carinhosa e muito competente. Me ajudou e ajuda a enxergar a dieta numa outra visão. É leve e saudável!</p><cite class="mono">Avaliação no Google</cite></blockquote><blockquote class="rcard" aria-hidden="true"><span class="stars" aria-hidden="true">★★★★★</span><p>Fiz acompanhamento de 3 meses: cuidadosa, atenciosa e acolhedora. Aprender a comer bem foi muito mais prazeroso do que eu imaginava.</p><cite class="mono">Avaliação no Google</cite></blockquote><blockquote class="rcard" aria-hidden="true"><span class="stars" aria-hidden="true">★★★★★</span><p>Além das consultas, a nutri disponibiliza um app em que é possível acompanhar a dieta, registrar por fotos e ver a evolução.</p><cite class="mono">Avaliação no Google</cite></blockquote><blockquote class="rcard" aria-hidden="true"><span class="stars" aria-hidden="true">★★★★★</span><p>Nunca fui em uma nutri que adaptasse tão bem a alimentação à minha rotina. Além de ser uma pessoa maravilhosa, é uma profissional incrível!</p><cite class="mono">Avaliação no Google</cite></blockquote><blockquote class="rcard" aria-hidden="true"><span class="stars" aria-hidden="true">★★★★★</span><p>Tenho intolerância à lactose e ela lidou com isso de forma incrível, adaptando minha alimentação sem dificuldade. Atendimento humanizado e escuta com atenção.</p><cite class="mono">Avaliação no Google</cite></blockquote></div></div>
+</div>
+</div>
+</div>
+<div class="ractions rv"><a class="btn" href="https://search.google.com/local/reviews?placeid=ChIJCWylsRLJoQARUuMksWHqM9A" target="_blank" rel="noopener">Ver todas no Google</a><a class="lnk" href="https://search.google.com/local/writereview?placeid=ChIJCWylsRLJoQARUuMksWHqM9A" target="_blank" rel="noopener">Já é paciente? Deixe sua avaliação →</a></div>
+</div>
+</section>
+
+<section class="sec" id="sobre">
+<div class="wrap">
+<div class="about">
+<div class="pic rv"><img id="apic" src="img/k-4.webp" alt="Karolaine Ribeiro no consultório, segurando uma xícara" style="object-position:50% 45%"><div class="glass"><span style="width:8px;height:8px;border-radius:50%;background:#7CE0B5"></span>Consultório · Centro, São João del Rei</div></div>
+<div>
+<span class="tag mono rv"><i></i>Sobre</span>
+<h2 class="rv">Sobre a sua <span class="it">nutri</span>.</h2>
+<p class="rv d1">Acredito em uma nutrição que acolhe, orienta e respeita a individualidade. Mais do que entregar um plano alimentar, quero ajudar você a construir uma relação mais tranquila com a comida, sabendo lidar com as dificuldades do dia a dia, construindo hábitos que permaneçam com você muito além do acompanhamento, conquistando assim um resultado duradouro.</p>
+<div class="table rv d2">
+<div class="row"><span class="mono">Graduação</span><b>Nutrição · UFLA</b><span>2015–2019</span></div>
+<div class="row"><span class="mono">Pós-graduação</span><b>Obesidade e Síndrome Metabólica</b><span>IPGS · 2022–2023</span></div>
+<div class="row"><span class="mono">Registro</span><b>CRN-9 23955</b><span>Ativo</span></div>
+</div>
+</div>
+</div>
+
+<div class="method" id="metodo">
+<div class="mhead"><div><span class="tag mono rv"><i></i>Como funciona</span><h2 class="rv">Três passos. Um plano <span class="it">possível</span>.</h2></div></div>
+<div class="mline" id="mline"><i></i></div>
+<div class="steps">
+<div class="step"><span class="mono">Passo 01</span><h3>Avaliação completa</h3><p>Histórico, rotina, exames, objetivos e avaliação física, com escuta atenta.</p></div>
+<div class="step"><span class="mono">Passo 02</span><h3>Plano construído com você</h3><p>Na consulta montamos juntas o esboço do plano, para caber no seu paladar e na sua rotina. Em até 24 horas, o plano completo chega no aplicativo.</p></div>
+<div class="step"><span class="mono">Passo 03</span><h3>Acompanhamento</h3><p>Suporte contínuo pelo WhatsApp para dúvidas e ajustes ilimitados durante todo o período contratado: 30, 90 ou 180 dias.</p></div>
+</div>
+<div class="alem rv"><span class="tag mono"><i></i>Saúde por completo</span><div><h3>Um cuidado que vai <span class="it">além do prato</span>.</h3><p>Meu acompanhamento vai além da elaboração de uma dieta. Também considero sua saúde de forma integral, avaliando, quando necessário, seus exames laboratoriais e possíveis necessidades de suplementação. Se houver indicação durante a nossa trajetória, a suplementação será prescrita de forma individualizada, de acordo com as suas necessidades.</p></div></div>
+</div>
+
+<div class="goal rv">
+<div class="l">
+<span class="tag mono"><i></i>Comece por aqui</span>
+<h2>Qual é o seu <span class="it">objetivo</span> hoje?</h2>
+<div class="chips" id="chips"></div>
+</div>
+<div class="r"><div class="gimg" id="gimg"></div><div class="gt"><span class="mono">Seu ponto de partida</span><h3 id="gt"></h3><p id="gx"></p><a class="btn lt" id="gl" href="https://wa.me/5532999649605">Quero começar <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div>
+</div>
+
+<div class="faq" id="duvidas">
+<div><span class="tag mono rv"><i></i>Dúvidas</span><h2 class="rv">Perguntas <span class="it">frequentes</span>.</h2></div>
+<div class="rv d1">
+<details><summary>O atendimento é presencial ou online?</summary><p>Os dois. Presencial no Centro de São João del Rei e online para qualquer cidade.</p></details>
+<details><summary>Como acontece a consulta online?</summary><p>No conforto da sua casa, pelo Google Meet ou Zoom. Antes da consulta, você envia peso, altura e fotos para a avaliação física, feita com apoio de uma ferramenta de inteligência artificial e analisada pela Karolaine.</p></details>
+<details><summary>Atende convênio?</summary><p>O atendimento é particular. Emitimos nota fiscal e recibo para você solicitar o reembolso ao seu plano.</p></details>
+<details><summary>Quais as formas de pagamento?</summary><p>Dinheiro, Pix ou cartão de crédito em até 6x.</p></details>
+<details><summary>O que levar na primeira consulta?</summary><p>Exames de sangue recentes, de até 6 meses.</p></details>
+<details><summary>A nutri pode pedir exames?</summary><p>Sim. Quando necessário, a Karolaine solicita exames para entender melhor a sua saúde e para orientar e analisar a suplementação.</p></details>
+<details><summary>Como me preparar para a avaliação física?</summary><p>Vá com roupas leves ou troque no consultório, e preencha os questionários pré-consulta antes do encontro.</p></details>
+<details><summary>Vou precisar cortar tudo o que gosto?</summary><p>Não. O plano é construído com você, para caber no seu paladar e na sua rotina, sem culpa nos momentos especiais.</p></details>
+</div>
+</div>
+
+<div class="contact rv" id="contato">
+<div class="l">
+<span class="tag mono"><i></i>Contato</span>
+<h2>Vamos montar o seu <span class="it">plano</span>?</h2>
+<p>Mande uma mensagem e receba os horários disponíveis.</p>
+<a class="btn lt" href="https://wa.me/5532999649605">WhatsApp (32) 99964-9605</a>
+<address><span>R. Padre José Maria Xavier, 123 · Centro</span><span>São João del Rei · MG</span><a href="https://www.instagram.com/nutrikarolaineribeiro">@nutrikarolaineribeiro</a></address>
+</div>
+<div class="r"><img src="https://images.unsplash.com/photo-1623428187969-5da2dcea5ebf?auto=format&fit=crop&w=1000&h=1100&q=75" alt="Bowl de salada sobre fundo escuro">
+<form id="form">
+<label class="mono" for="fn" style="color:#B9D9D1">Fale comigo</label>
+<input id="fn" type="text" name="nome" placeholder="Seu nome" required>
+<input type="tel" name="telefone" placeholder="Seu WhatsApp" aria-label="Seu WhatsApp">
+<textarea name="mensagem" rows="2" placeholder="Como posso ajudar?" aria-label="Como posso ajudar?"></textarea>
+<button class="btn lt" type="submit">Enviar pelo WhatsApp</button>
+</form>
+</div>
+</div>
+</div>
+</section>
+</main>
+
+<footer><div class="wrap"><img src="img/logo-kr.webp" alt=""><span class="mono">Karolaine Ribeiro · Nutricionista · CRN-9 23955</span><a class="mono" href="https://reinventar.dev">Site por Reinventar</a></div></footer>
+
+<a class="wa" href="https://wa.me/5532999649605" aria-label="Falar com a Karolaine no WhatsApp"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20l1.2-5.1A8.5 8.5 0 1 1 21 11.5z"/></svg></a>
+
+<script>
+(function(){
+var WA='https://wa.me/5532999649605?text=';
+function cl(v,a,b){return v<a?a:v>b?b:v}
+function ease(t){return t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2}
+function prog(el){var r=el.getBoundingClientRect();return cl(-r.top/(r.height-innerHeight),0,1)}
+
+var i=0,t,sl=document.querySelectorAll('.sl'),im=document.querySelectorAll('#panel>img'),pr=document.querySelectorAll('.ctl i'),num=document.getElementById('num');
+function show(n){i=(n+3)%3;sl.forEach(function(e,k){e.classList.toggle('on',k===i)});im.forEach(function(e){e.setAttribute('data-s',i)});
+pr.forEach(function(e,k){e.classList.remove('run');void e.offsetWidth;if(k===i)e.classList.add('run')});num.textContent='0'+(i+1)}
+function start(){clearInterval(t);t=setInterval(function(){show(i+1)},6500)}
+document.querySelectorAll('[data-go]').forEach(function(b){b.addEventListener('click',function(){show(+b.dataset.go);start()})});
+show(0);start();
+
+var mx=0,my=0,hero=document.getElementById('inicio');
+hero.addEventListener('mousemove',function(e){mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5;req()});
+var hf=[].slice.call(document.querySelectorAll('[data-f]')),pf=[].slice.call(document.querySelectorAll('[data-p]'));
+var dirs={1:[.2,-1],2:[-1,-.4],3:[.3,1],4:[-1,.6]};
+var panel=document.getElementById('panel'),bar=document.getElementById('bar');
+function $(x){return document.getElementById(x)}
+var SC=[{el:$('prato'),img:$('pimg'),pic:$('ppic'),text:$('ptext'),label:$('plabel'),chips:$('chipsF'),fr:pf,s:0},{el:$('zoom'),img:$('zimg'),pic:$('zpic'),text:$('ztext'),label:$('zlabel'),s:0}];
+var track=document.getElementById('track'),sn=document.getElementById('sn');
+var tex=document.getElementById('tex'),wimg=document.getElementById('wimg'),apic=document.getElementById('apic');
+var mline=document.querySelector('#mline i'),steps=document.querySelectorAll('.step');
+var rv=[].slice.call(document.querySelectorAll('.rv'));
+var t0=performance.now();
+
+function frame(){
+var y=scrollY,vh=innerHeight,vw=innerWidth,h=document.documentElement.scrollHeight-vh,now=(performance.now()-t0)/1000;
+bar.style.transform='scaleX('+(h>0?y/h:0)+')';
+/* hero */
+var hp=cl(y/vh,0,1);
+hf.forEach(function(e,k){var d=dirs[e.dataset.f],bob=Math.sin(now*.8+k*1.7)*10;
+e.style.transform='translate('+(mx*(30+k*12)+d[0]*hp*260)+'px,'+(my*(30+k*12)+d[1]*hp*260+bob)+'px) rotate('+(Math.sin(now*.5+k)*6+hp*(k%2?40:-40))+'deg)'});
+if(vw>1000)panel.style.transform='translateY('+(hp*40)+'px)';
+/* photo scenes (smoothed) */
+SC.forEach(function(c){var target=prog(c.el);c.s+=(target-c.s)*.085;if(Math.abs(target-c.s)<.0004)c.s=target;var s=c.s;
+var q=ease(cl((s-.04)/.52,0,1)),m=vw<1000;
+var T=(m?36:30)*(1-q),B=(m?10:7)*(1-q),X=(m?6:17)*(1-q),R=28*(1-q);
+c.img.style.clipPath='inset('+T+'% '+X+'% '+B+'% '+X+'% round '+R+'px)';
+c.pic.style.transform='scale('+(1.1-.1*q)+')';
+c.img.style.setProperty('--o',cl((s-.48)/.2,0,1));
+var lt=cl((s-.06)/.26,0,1);c.label.style.opacity=1-lt;c.label.style.transform='translateY('+(-lt*40)+'px)';
+var tp=cl((s-.56)/.16,0,1);c.text.style.opacity=tp;c.text.style.transform='translateY(calc(-50% + '+((1-tp)*30)+'px))';
+if(c.chips)c.chips.style.opacity=cl((s-.66)/.14,0,1);
+if(c.fr)c.fr.forEach(function(e,k){var f=cl(s/.4,0,1),d=k%2?1:-1;e.style.opacity=1-f;e.style.transform='translate('+(d*f*200)+'px,'+(Math.sin(now*.8+k)*8-f*90)+'px) rotate('+(d*f*40+Math.sin(now*.6+k)*5)+'deg)'});
+});
+/* services */
+var sp=prog(document.getElementById('serv'));var max=track.scrollWidth-vw+Math.max(40,vw/2-620);
+track.style.transform='translateX('+(-sp*Math.max(0,max))+'px)';sn.textContent='0'+Math.min(8,1+Math.round(sp*7));
+/* wood + photos */
+var wr=tex.parentElement.getBoundingClientRect();tex.style.transform='translateY('+((wr.top)*-.12)+'px)';
+var r1=wimg.getBoundingClientRect();wimg.style.transform='scale(1.12) translateY('+((r1.top-vh/2)*-.05)+'px)';
+var r2=apic.getBoundingClientRect();apic.style.transform='scale(1.12) translateY('+((r2.top-vh/2)*-.05)+'px)';
+/* method line */
+var mr=mline.parentElement.getBoundingClientRect(),mp=cl((vh*.85-mr.top)/(vh*.6),0,1);mline.style.transform='scaleX('+mp+')';
+steps.forEach(function(s,k){s.classList.toggle('lit',mp>k/3+.05)});
+rv=rv.filter(function(e){if(e.getBoundingClientRect().top<vh*.9){e.classList.add('in');return false}return true});
+}
+var ticking=false;function req(){if(!ticking){ticking=true;requestAnimationFrame(function(){ticking=false;frame()})}}
+addEventListener('scroll',req,{passive:true});addEventListener('resize',req);
+(function idle(){frame();requestAnimationFrame(idle)})();
+
+var IMG='https://images.unsplash.com/';
+var G=[['Lipedema','Lipedema','Estratégia alimentar para aliviar sintomas e apoiar o tratamento.','https://images.pexels.com/photos/4672470/pexels-photo-4672470.jpeg?auto=compress&cs=tinysrgb&w=900'],
+['Emagrecer','Emagrecimento e reeducação alimentar','Seja para perder poucos quilos ou para uma perda maior, como 20 kg ou mais: um plano que cabe na sua vida real.','img/filosofia-prato.webp'],
+['Tratar a obesidade','Tratamento da obesidade','Acompanhamento especializado, sem julgamentos. O de 6 meses é o mais indicado.','https://images.pexels.com/photos/12599543/pexels-photo-12599543.jpeg?auto=compress&cs=tinysrgb&w=900'],
+['Uso canetas','Tratamento medicamentoso para emagrecer','Acompanhamento nutricional durante o uso das canetas, preservando a massa muscular e evitando o efeito rebote.','https://images.pexels.com/photos/7653692/pexels-photo-7653692.jpeg?auto=compress&cs=tinysrgb&w=900'],
+['Menopausa','Emagrecimento na menopausa','Cuidado nutricional para as mudanças do corpo nessa fase.','https://images.pexels.com/photos/7500425/pexels-photo-7500425.jpeg?auto=compress&cs=tinysrgb&w=900'],
+['Cuidar da saúde','Doenças crônicas','Diabetes, hipertensão e colesterol: alimentação para melhorar exames e saúde.','https://images.pexels.com/photos/6823480/pexels-photo-6823480.jpeg?auto=compress&cs=tinysrgb&w=900']];
+var chips=document.getElementById('chips'),gimg=document.getElementById('gimg');
+G.forEach(function(g,n){var b=document.createElement('button');b.type='button';b.textContent=g[0];b.addEventListener('click',function(){goal(n)});chips.appendChild(b)});
+function goal(n){[].forEach.call(chips.children,function(b,k){b.setAttribute('aria-pressed',k===n?'true':'false')});
+document.getElementById('gt').textContent=G[n][1];document.getElementById('gx').textContent=G[n][2];
+gimg.style.opacity=0;setTimeout(function(){gimg.style.setProperty('--img','url('+G[n][3]+')');gimg.style.opacity=1},250);
+document.getElementById('gl').href=WA+encodeURIComponent('Olá, Karolaine! Vim pelo site e quero ajuda com: '+G[n][1]+'.')}
+goal(0);
+var pl=document.getElementById('player');function tog(){if(pl.querySelector('video'))return;var v=document.createElement('video');v.src='video/apresentacao.mp4';v.poster='video/apresentacao-capa.webp';v.controls=true;v.playsInline=true;v.setAttribute('playsinline','');pl.appendChild(v);pl.classList.add('vid');v.play().catch(function(){})}
+pl.addEventListener('click',tog);pl.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();tog()}});
+document.getElementById('form').addEventListener('submit',function(e){e.preventDefault();var f=e.target;
+window.open(WA+encodeURIComponent('Olá, Karolaine! Meu nome é '+f.nome.value+'. '+f.mensagem.value),'_blank','noopener')});
+})();
+</script>
+</body>
+</html>
