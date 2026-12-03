@@ -331,6 +331,16 @@ footer img{width:56px;height:54px;object-fit:contain}
 .gscore b{font-size:48px;line-height:1;font-weight:600;color:var(--deep)}
 .gscore div{display:flex;flex-direction:column;gap:4px}.gscore span:not(.stars){font-size:14px;color:var(--mut)}
 .stars{color:#EAA337;letter-spacing:2px;font-size:18px}
+.rlay{display:grid;grid-template-columns:.9fr 2fr;gap:20px;align-items:stretch}
+.rsum{padding:28px;border-radius:24px;background:#fff;border:1px solid var(--line);display:flex;flex-direction:column;gap:22px}
+.rs-top{display:flex;gap:22px;align-items:center}
+.bars{flex:1;display:flex;flex-direction:column;gap:7px}
+.bars div{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--mut)}
+.bars i{flex:1;height:8px;border-radius:8px;background:#EEF0EE;overflow:hidden}.bars b{display:block;height:100%;background:#EAA337;border-radius:8px}
+.rs-score{display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center}
+.rs-score b{font-size:52px;line-height:1;font-weight:600;color:var(--deep)}.rs-score span:last-child{font-size:13px;color:var(--teal);max-width:120px}
+.hl3{list-style:none;margin:0;padding:18px 0 0;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:14px}
+.hl3 li{font-size:15px;line-height:1.5;color:var(--ink)}.hl3 b{font-weight:600}
 .rgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .rcard{margin:0;padding:28px;border-radius:24px;background:#fff;border:1px solid var(--line);display:flex;flex-direction:column;gap:14px}
 .rcard p{margin:0;font-size:17px;line-height:1.6;color:var(--ink)}
@@ -456,7 +466,7 @@ footer img{width:56px;height:54px;object-fit:contain}
 .ptext,.ztext{left:22px;right:22px}
 .chipsF{display:none}
 .wood .wrap,.about,.goal,.faq,.contact,.quem .wrap,.plans,.app .wrap,.solo,.alem,.rgrid{grid-template-columns:1fr;gap:40px}
-.rgrid{gap:14px}.rhead{flex-direction:column;align-items:flex-start;gap:20px}.revs{padding:80px 0 20px}
+.rgrid{gap:14px}.rlay{grid-template-columns:1fr}.rhead{flex-direction:column;align-items:flex-start;gap:20px}.revs{padding:80px 0 20px}
 .solo,.alem{gap:14px;padding:28px 24px}.solo{gap:16px}.feats{grid-template-columns:1fr}.app{padding:90px 0 20px}
 .plans{gap:22px}.quem{padding:80px 0 10px}.acomp{padding:100px 0 30px}
 .goal .l{padding:36px 26px}
@@ -663,12 +673,19 @@ footer img{width:56px;height:54px;object-fit:contain}
 <div class="wrap">
 <div class="rhead">
 <div><span class="tag mono rv"><i></i>Avaliações</span><h2 class="rv">O que dizem as <span class="it">pacientes</span>.</h2></div>
-<div class="gscore rv d1"><b>5,0</b><div><span class="stars" aria-hidden="true">★★★★★</span><span>Mais de 60 avaliações no Google</span></div></div>
+
+</div>
+<div class="rlay">
+<div class="rsum rv">
+<div class="rs-top"><div class="bars"><div><span>5</span><i><b style="width:100%"></b></i></div><div><span>4</span><i><b style="width:2%"></b></i></div><div><span>3</span><i><b style="width:2%"></b></i></div><div><span>2</span><i><b style="width:2%"></b></i></div><div><span>1</span><i><b style="width:2%"></b></i></div></div>
+<div class="rs-score"><b>5,0</b><span class="stars" aria-hidden="true">★★★★★</span><span>Mais de 60 avaliações no Google</span></div></div>
+<ul class="hl3"><li>“Me ajudou a enxergar a <b>dieta</b> numa outra <b>visão</b>.”</li><li>“Já faz mais de um ano de acompanhamento e não troco de <b>profissional</b>.”</li><li>“Hoje tenho uma nova <b>visão</b> da <b>alimentação</b> que levarei pra toda <b>vida</b>.”</li></ul>
 </div>
 <div class="rgrid">
 <blockquote class="rcard rv"><span class="stars" aria-hidden="true">★★★★★</span><p>Profissional muito competente, gentil e solícita, que está sempre se capacitando. Inclui nas dietas algo prazeroso, atende com escuta ativa e acompanha semanalmente o processo.</p><cite class="mono">Avaliação no Google</cite></blockquote>
 <blockquote class="rcard rv d1"><span class="stars" aria-hidden="true">★★★★★</span><p>O seu diferencial é a atenção que ela dá tanto presencial quanto online e o suporte com dicas práticas. Para mim, que sou intolerante à lactose, fez toda a diferença.</p><cite class="mono">Avaliação no Google</cite></blockquote>
 <blockquote class="rcard rv d2"><span class="stars" aria-hidden="true">★★★★★</span><p>Uma profissional atenciosa, humana e sempre pronta a nos receber da melhor forma possível. Um trabalho feito com amor e dedicação!</p><cite class="mono">Avaliação no Google</cite></blockquote>
+</div>
 </div>
 <div class="ractions rv"><a class="btn" href="https://search.google.com/local/reviews?placeid=ChIJCWylsRLJoQARUuMksWHqM9A" target="_blank" rel="noopener">Ver todas no Google</a><a class="lnk" href="https://search.google.com/local/writereview?placeid=ChIJCWylsRLJoQARUuMksWHqM9A" target="_blank" rel="noopener">Já é paciente? Deixe sua avaliação →</a></div>
 </div>
