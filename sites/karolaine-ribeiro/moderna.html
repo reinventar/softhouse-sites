@@ -502,6 +502,24 @@ footer img{width:56px;height:54px;object-fit:contain}
 /* refinamento tipográfico */
 h1,h2{font-weight:300}h1 .it,h2 .it,blockquote .it{font-weight:400;letter-spacing:0}
 p{text-wrap:pretty}
+
+/* versão clean: mais respiro, menos elementos */
+.stats,.panel .glass.g1,.panel .glass.g2,.chipsF,.hl3{display:none!important}
+.feats span{display:none}.feats div{padding:12px 0 12px 22px}.feats div::before{top:19px}
+.feats b{font-weight:500;font-size:15.5px}
+@media (min-width:1001px){
+.sec{padding:200px 0}.acomp{padding:200px 0 60px}.app{padding:170px 0 60px}.revs{padding:180px 0 40px}
+.vsec{padding:200px 0 80px}.quem{padding:160px 0 50px}.wood{padding:210px 0}
+.vhead,.rhead,.shead,.mhead{margin-bottom:64px}
+.plans{gap:30px}.goal{margin-top:200px}.faq{margin-top:200px}
+}
+.plan,.card,.rcard,.step,.goal{border-color:rgba(20,33,30,.07)}
+.plan:hover{box-shadow:0 30px 60px rgba(20,33,30,.07)}
+.plan .ptx{padding:30px 32px 34px;gap:12px}.plan p{font-size:14.5px;line-height:1.65}
+.plan ul{gap:9px;font-size:14.5px;color:var(--mut)}
+.tag{opacity:.85}
+.rmq .rcard{box-shadow:none}
+.rsum{align-self:center}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Karolaine Ribeiro · Nutricionista","description":"Nutrição clínica: emagrecimento e reeducação alimentar, obesidade, canetas emagrecedoras, pré e pós-bariátrica, lipedema, doenças crônicas, menopausa e saúde intestinal.","telephone":"+55 32 99964-9605","address":{"@type":"PostalAddress","streetAddress":"R. Padre José Maria Xavier, 123","addressLocality":"São João del Rei","addressRegion":"MG","postalCode":"36307-340","addressCountry":"BR"},"url":"https://karolaine.reinventar.dev","sameAs":["https://www.instagram.com/nutrikarolaineribeiro"]}</script>
 </head>
@@ -856,12 +874,14 @@ addEventListener('scroll',req,{passive:true});addEventListener('resize',req);
 (function idle(){frame();requestAnimationFrame(idle)})();
 
 var IMG='https://images.unsplash.com/';
-var G=[['Lipedema','Lipedema','Estratégia alimentar para aliviar sintomas e apoiar o tratamento.','https://images.pexels.com/photos/4672470/pexels-photo-4672470.jpeg?auto=compress&cs=tinysrgb&w=900'],
-['Emagrecer','Emagrecimento e reeducação alimentar','Seja para perder poucos quilos ou para uma perda maior, como 20 kg ou mais: um plano que cabe na sua vida real.','img/filosofia-prato.webp'],
-['Tratar a obesidade','Tratamento da obesidade','Acompanhamento especializado, sem julgamentos. O de 6 meses é o mais indicado.','https://images.pexels.com/photos/12599543/pexels-photo-12599543.jpeg?auto=compress&cs=tinysrgb&w=900'],
-['Uso canetas','Tratamento medicamentoso para emagrecer','Acompanhamento nutricional durante o uso das canetas, preservando a massa muscular e evitando o efeito rebote.','https://images.pexels.com/photos/7653692/pexels-photo-7653692.jpeg?auto=compress&cs=tinysrgb&w=900'],
-['Menopausa','Emagrecimento na menopausa','Cuidado nutricional para as mudanças do corpo nessa fase.','https://images.pexels.com/photos/7500425/pexels-photo-7500425.jpeg?auto=compress&cs=tinysrgb&w=900'],
-['Cuidar da saúde','Doenças crônicas','Diabetes, hipertensão e colesterol: alimentação para melhorar exames e saúde.','https://images.pexels.com/photos/6823480/pexels-photo-6823480.jpeg?auto=compress&cs=tinysrgb&w=900']];
+var G=[['Tratar a obesidade','Tratamento da obesidade','Acompanhamento especializado em obesidade e síndrome metabólica, sem julgamentos.','img/k-19.webp'],
+['Lipedema','Lipedema','Estratégia alimentar para aliviar sintomas e apoiar o tratamento do lipedema.','img/serv-lip.webp'],
+['Menopausa','Emagrecimento na menopausa','Cuidado nutricional para as mudanças do corpo nessa fase, com leveza.','img/serv-men.webp'],
+['Emagrecer','Emagrecimento e reeducação alimentar','Para quem quer perder poucos quilos e ajustar o corpo, e para quem precisa de uma perda maior, como 20 kg ou mais. Sempre com comida de verdade.','img/filosofia-prato.webp'],
+['Uso canetas','Tratamento medicamentoso para emagrecer','Acompanhamento nutricional durante o uso das canetas emagrecedoras: ingestão de proteína, preservação da massa muscular e adequação nutricional, ajudando a reduzir efeitos colaterais e a evitar o efeito rebote.','img/serv-med.webp'],
+['Bariátrica','Pré e pós-bariátrica','Preparo nutricional para a cirurgia e suporte em cada fase da adaptação.','img/serv-bar.webp'],
+['Doenças crônicas','Doenças crônicas','Diabetes, hipertensão e colesterol: alimentação para melhorar exames e saúde.','img/k-23.webp'],
+['Saúde intestinal','Saúde intestinal','Alimentação para um intestino que funciona bem e reflete em todo o corpo.','img/serv-int.webp']];
 var chips=document.getElementById('chips'),gimg=document.getElementById('gimg');
 G.forEach(function(g,n){var b=document.createElement('button');b.type='button';b.textContent=g[0];b.addEventListener('click',function(){goal(n)});chips.appendChild(b)});
 function goal(n){[].forEach.call(chips.children,function(b,k){b.setAttribute('aria-pressed',k===n?'true':'false')});
