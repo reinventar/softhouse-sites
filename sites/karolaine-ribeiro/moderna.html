@@ -306,6 +306,21 @@ footer img{width:56px;height:54px;object-fit:contain}
 .badge{position:absolute;z-index:2;left:16px;top:16px;background:#F3C784;color:var(--deep)!important;padding:7px 10px;border-radius:8px}
 .badge.lt{background:rgba(255,255,255,.9)}
 .ainote{margin:26px 0 0;padding:18px 22px;border-radius:16px;background:var(--mint);color:var(--deep);font-size:15px;line-height:1.6}
+.plan .pl{color:var(--ink);font-weight:500}.plan.star .pl{color:#fff}
+.solo,.alem{margin-top:26px;display:grid;grid-template-columns:200px 1fr;gap:30px;align-items:start;padding:34px 38px;border-radius:26px}
+.solo{background:var(--deep);color:#fff}.solo .tag{color:#F3C784}.solo h3,.alem h3{font-size:clamp(26px,2.6vw,38px);line-height:1.05}.solo .it{color:#F3C784}
+.solo p,.alem p{margin:12px 0 0;font-size:16px;line-height:1.65}.solo p{color:#B9D9D1}
+.alem{background:var(--mint);color:var(--deep);margin-top:60px}.alem .it{color:var(--teal)}
+.app{padding:130px 0 40px}
+.app .wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:64px;align-items:center}
+.app .apic{position:relative;border-radius:30px;overflow:hidden;aspect-ratio:4/5}
+.app .apic img{width:100%;height:100%;object-fit:cover;object-position:50% 35%}
+.app .apic .glass{position:absolute;left:18px;bottom:18px}
+.app h2{font-size:clamp(36px,4vw,62px);line-height:1;margin:16px 0 20px}.app h2 .it{color:var(--teal)}
+.app p{margin:0 0 14px;font-size:17px;line-height:1.65;color:var(--mut)}
+.feats{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}
+.feats div{padding:16px 18px;border-radius:16px;background:#fff;border:1px solid var(--line);display:flex;flex-direction:column;gap:4px}
+.feats b{font-size:16px;font-weight:600;color:var(--deep)}.feats span{font-size:14px;line-height:1.45;color:var(--mut)}
 /* video + materials (ilustrativo) */
 .vsec{padding:150px 0 60px}
 .vhead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:20px;margin-bottom:40px}
@@ -424,7 +439,8 @@ footer img{width:56px;height:54px;object-fit:contain}
 .cue{display:none}
 .ptext,.ztext{left:22px;right:22px}
 .chipsF{display:none}
-.wood .wrap,.about,.goal,.faq,.contact,.quem .wrap,.plans{grid-template-columns:1fr;gap:40px}
+.wood .wrap,.about,.goal,.faq,.contact,.quem .wrap,.plans,.app .wrap,.solo,.alem{grid-template-columns:1fr;gap:40px}
+.solo,.alem{gap:14px;padding:28px 24px}.feats{grid-template-columns:1fr}.app{padding:90px 0 20px}
 .plans{gap:22px}.quem{padding:80px 0 10px}.acomp{padding:100px 0 30px}
 .goal .l{padding:36px 26px}
 .row{grid-template-columns:1fr;gap:4px}
@@ -550,13 +566,33 @@ footer img{width:56px;height:54px;object-fit:contain}
 <section class="acomp" id="acomp" aria-label="Acompanhamentos">
 <div class="wrap">
 <div class="vhead"><div><span class="tag mono rv"><i></i>Acompanhamentos</span><h2 class="rv">Escolha o tempo do <span class="it">seu cuidado</span>.</h2></div>
-<p class="rv d1">Em todos, suporte pelo WhatsApp para dúvidas e ajustes durante o período contratado.</p></div>
+<p class="rv d1">Varia de acordo com a sua necessidade, seus objetivos e o nível de acompanhamento que você precisa ou deseja.</p></div>
 <div class="plans">
-<article class="plan rv"><div class="pimg2" style="--img:url('img/k-celular.webp');background-position:50% 30%"></div><div class="ptx"><span class="mono">30 dias · Pontual</span><h3>Acompanhamento pontual</h3><p>Para um ajuste específico ou um primeiro passo, com plano individualizado e suporte por 30 dias.</p><a href="https://wa.me/5532999649605?text=Ol%C3%A1%2C%20Karolaine!%20Quero%20saber%20sobre%20o%20acompanhamento%20de%2030%20dias.">Saber mais →</a></div></article>
-<article class="plan star rv d1"><span class="badge mono">Mais escolhido</span><div class="pimg2" style="--img:url('img/k-modelos.webp');background-position:50% 30%"></div><div class="ptx"><span class="mono">90 dias</span><h3>Acompanhamento de 3 meses</h3><p>Tempo para criar hábitos que ficam, com a nutri mais próxima.</p><ul><li>Ajustes ilimitados</li><li>Aplicativo de acompanhamento</li><li>Acompanhamento semanal de hábitos</li><li>Suporte contínuo pelo WhatsApp</li></ul><a class="btn" href="https://wa.me/5532999649605?text=Ol%C3%A1%2C%20Karolaine!%20Quero%20saber%20sobre%20o%20acompanhamento%20de%2090%20dias.">Quero começar</a></div></article>
-<article class="plan rv d2"><span class="badge mono lt">Indicado para obesidade</span><div class="pimg2" style="--img:url('img/k-notebook.webp');background-position:50% 40%"></div><div class="ptx"><span class="mono">6 meses</span><h3>Acompanhamento de 6 meses</h3><p>O melhor caminho para o tratamento da obesidade, com cuidado contínuo e resultado duradouro.</p><ul><li>Ajustes ilimitados</li><li>Aplicativo com inteligência artificial</li><li>Acompanhamento semanal de hábitos</li><li>Suporte contínuo pelo WhatsApp</li></ul><a href="https://wa.me/5532999649605?text=Ol%C3%A1%2C%20Karolaine!%20Quero%20saber%20sobre%20o%20acompanhamento%20de%206%20meses.">Saber mais →</a></div></article>
+<article class="plan rv"><div class="pimg2" style="--img:url('img/k-pasta.webp');background-position:50% 45%"></div><div class="ptx"><span class="mono">30 dias · 1 consulta</span><h3>Direcionamento nutricional inicial</h3><p class="pl">Porta de entrada para os primeiros resultados.</p><p>Para quem busca avaliação nutricional inicial e um planejamento alimentar individualizado, precisa de orientações pontuais ou quer começar o cuidado sem um compromisso prolongado. Também é uma opção para quem já tem autonomia e não precisa de monitoramento frequente.</p><a href="https://wa.me/5532999649605?text=Ol%C3%A1%2C%20Karolaine!%20Quero%20saber%20sobre%20o%20acompanhamento%20de%2030%20dias.">Saber mais →</a></div></article>
+<article class="plan star rv d1"><span class="badge mono">Mais escolhido</span><div class="pimg2" style="--img:url('img/k-modelos.webp');background-position:50% 30%"></div><div class="ptx"><span class="mono">90 dias · 3 consultas</span><h3>Acompanhamento e construção de hábitos</h3><p>Para quem deseja desenvolver novos hábitos alimentares com leveza e precisa de suporte mais próximo para colocar as orientações em prática e acompanhar sua evolução.</p><ul><li>Check-ins semanais pelo LiveClin</li><li>Ajustes contínuos</li><li>Plano completo no aplicativo</li><li>Suporte pelo WhatsApp</li></ul><a class="btn" href="https://wa.me/5532999649605?text=Ol%C3%A1%2C%20Karolaine!%20Quero%20saber%20sobre%20o%20acompanhamento%20de%2090%20dias.">Quero começar</a></div></article>
+<article class="plan rv d2"><span class="badge mono lt">Programa completo</span><div class="pimg2" style="--img:url('img/k-notebook.webp');background-position:50% 40%"></div><div class="ptx"><span class="mono">180 dias · 6 consultas</span><h3>Acompanhamento contínuo</h3><p class="pl">Para quem busca resultados sustentáveis.</p><p>Um cuidado nutricional mais prolongado, com reavaliações e adaptações ao longo do tempo. Ideal para quem precisa de mais suporte para implementar mudanças, superar dificuldades e consolidar novos hábitos.</p><ul><li>Check-ins semanais pelo LiveClin</li><li>Reavaliações ao longo do processo</li><li>Plano completo no aplicativo</li><li>Suporte pelo WhatsApp</li></ul><a href="https://wa.me/5532999649605?text=Ol%C3%A1%2C%20Karolaine!%20Quero%20saber%20sobre%20o%20acompanhamento%20de%20180%20dias.">Saber mais →</a></div></article>
 </div>
-<p class="ainote rv"><b>Diferencial dos acompanhamentos de 3 e 6 meses:</b> acompanhamento semanal pelo aplicativo para registrar seus hábitos. No de 6 meses, o aplicativo conta com inteligência artificial para acompanhar sua rotina de perto. A análise e os ajustes são sempre feitos pela Karolaine.</p>
+<div class="solo rv"><span class="tag mono"><i></i>90 e 180 dias</span><div><h3>Você não fica sozinha <span class="it">entre as consultas</span>!</h3><p>Além do suporte constante pelo WhatsApp durante todo o acompanhamento, nas modalidades de 90 e 180 dias usamos o LiveClin para acompanhar sua evolução toda semana, com check-ins sobre hábitos, dificuldades, evolução e resultados. Assim, consigo ajustar estratégias e otimizar seu planejamento ao longo do processo, sem esperar até a próxima consulta.</p></div></div>
+</div>
+</section>
+
+<section class="app" id="app" aria-label="Aplicativo exclusivo">
+<div class="wrap">
+<div class="apic rv"><img src="img/k-celular.webp" alt="Karolaine Ribeiro usando o celular no consultório"><div class="glass"><span style="width:8px;height:8px;border-radius:50%;background:#7CE0B5"></span>Plano completo no app em até 24h</div></div>
+<div>
+<span class="tag mono rv"><i></i>Aplicativo exclusivo</span>
+<h2 class="rv">É o nosso <span class="it">ponto de encontro</span>.</h2>
+<p class="rv d1">Nosso planejamento é construído em conjunto: você participa de cada escolha, alimento, horário e refeição. Na consulta, montamos juntas o esboço do seu plano, alinhando suas preferências, seu paladar, sua rotina e suas necessidades, sem alimentos mirabolantes ou que você não consome. Você já sai com direcionamentos práticos para começar na próxima refeição, com o que tem em casa.</p>
+<p class="rv d1">Em até 24 horas após a consulta, você recebe o plano alimentar completo no aplicativo, com quantidades, substituições e orientações individualizadas. Mais do que um aplicativo de dieta, é um espaço exclusivo para as minhas pacientes.</p>
+<div class="feats rv d2">
+<div><b>Seu plano alimentar</b><span>Refeições, quantidades e orientações sempre à mão.</span></div>
+<div><b>Substituições</b><span>Alternativas para variar sem sair do planejamento e sem enjoar.</span></div>
+<div><b>Lista de compras</b><span>Personalizada de acordo com o seu cardápio.</span></div>
+<div><b>Avaliações físicas</b><span>Acompanhe seus resultados e sua evolução.</span></div>
+<div><b>Metas e combinados</b><span>Os objetivos e estratégias definidos em cada consulta.</span></div>
+<div><b>Lembretes</b><span>Notificações para manter o foco nos cuidados.</span></div>
+</div>
+</div>
 </div>
 </section>
 
@@ -567,7 +603,7 @@ footer img{width:56px;height:54px;object-fit:contain}
 <article class="card" style="--img:url('https://images.pexels.com/photos/4672470/pexels-photo-4672470.jpeg?auto=compress&cs=tinysrgb&w=900');--pos:50% 50%"><div class="ph"><span class="mono">01</span></div><div class="tx"><h3>Lipedema</h3><p>Estratégia alimentar para aliviar sintomas e apoiar o tratamento do lipedema.</p><a href="https://wa.me/5532999649605?text=Ol%C3%A1%2C%20Karolaine%21%20Quero%20saber%20sobre%20lipedema.">Agendar →</a></div></article>
 <article class="card" style="--img:url('img/filosofia-prato.webp');--pos:50% 62%"><div class="ph"><span class="mono">02</span></div><div class="tx"><h3>Emagrecimento e reeducação alimentar</h3><p>Para quem quer perder poucos quilos e ajustar o corpo, e para quem precisa de uma perda maior, como 20 kg ou mais. Sempre com comida de verdade.</p><a href="https://wa.me/5532999649605?text=Ol%C3%A1%2C%20Karolaine%21%20Quero%20saber%20sobre%20emagrecimento%20e%20reeduca%C3%A7%C3%A3o%20alimentar.">Agendar →</a></div></article>
 <article class="card" style="--img:url('https://images.pexels.com/photos/12599543/pexels-photo-12599543.jpeg?auto=compress&cs=tinysrgb&w=900');--pos:50% 40%"><div class="ph"><span class="mono">03</span></div><div class="tx"><h3>Tratamento da obesidade</h3><p>Acompanhamento especializado em obesidade e síndrome metabólica, sem julgamentos.</p><a href="https://wa.me/5532999649605?text=Ol%C3%A1%2C%20Karolaine%21%20Quero%20saber%20sobre%20tratamento%20da%20obesidade.">Agendar →</a></div></article>
-<article class="card" style="--img:url('https://images.pexels.com/photos/7653692/pexels-photo-7653692.jpeg?auto=compress&cs=tinysrgb&w=900');--pos:50% 45%"><div class="ph"><span class="mono">04</span></div><div class="tx"><h3>Canetas emagrecedoras</h3><p>Como comer certo durante o uso das canetas para emagrecer mais e melhor, preservando a massa magra.</p><a href="https://wa.me/5532999649605?text=Ol%C3%A1%2C%20Karolaine%21%20Quero%20saber%20sobre%20alimenta%C3%A7%C3%A3o%20com%20canetas%20emagrecedoras.">Agendar →</a></div></article>
+<article class="card" style="--img:url('https://images.pexels.com/photos/7653692/pexels-photo-7653692.jpeg?auto=compress&cs=tinysrgb&w=900');--pos:50% 45%"><div class="ph"><span class="mono">04</span></div><div class="tx"><h3>Tratamento medicamentoso para emagrecer</h3><p>Acompanhamento nutricional durante o uso das canetas emagrecedoras: ingestão de proteína, preservação da massa muscular e adequação nutricional, ajudando a reduzir efeitos colaterais e a evitar o efeito rebote.</p><a href="https://wa.me/5532999649605?text=Ol%C3%A1%2C%20Karolaine%21%20Quero%20saber%20sobre%20acompanhamento%20durante%20o%20tratamento%20medicamentoso%20para%20emagrecer.">Agendar →</a></div></article>
 <article class="card" style="--img:url('img/food-sanduiche.webp');--pos:50% 55%"><div class="ph"><span class="mono">05</span></div><div class="tx"><h3>Pré e pós-bariátrica</h3><p>Preparo nutricional para a cirurgia e suporte em cada fase da adaptação.</p><a href="https://wa.me/5532999649605?text=Ol%C3%A1%2C%20Karolaine%21%20Quero%20saber%20sobre%20pr%C3%A9%20e%20p%C3%B3s-bari%C3%A1trica.">Agendar →</a></div></article>
 <article class="card" style="--img:url('https://images.pexels.com/photos/6823480/pexels-photo-6823480.jpeg?auto=compress&cs=tinysrgb&w=900');--pos:50% 50%"><div class="ph"><span class="mono">06</span></div><div class="tx"><h3>Doenças crônicas</h3><p>Diabetes, hipertensão e colesterol: alimentação para melhorar exames e saúde.</p><a href="https://wa.me/5532999649605?text=Ol%C3%A1%2C%20Karolaine%21%20Quero%20saber%20sobre%20tratamento%20de%20doen%C3%A7as%20cr%C3%B4nicas.">Agendar →</a></div></article>
 <article class="card" style="--img:url('https://images.pexels.com/photos/7500425/pexels-photo-7500425.jpeg?auto=compress&cs=tinysrgb&w=900');--pos:50% 30%"><div class="ph"><span class="mono">07</span></div><div class="tx"><h3>Emagrecimento na menopausa</h3><p>Cuidado nutricional para as mudanças do corpo nessa fase, com leveza.</p><a href="https://wa.me/5532999649605?text=Ol%C3%A1%2C%20Karolaine%21%20Quero%20saber%20sobre%20emagrecimento%20na%20menopausa.">Agendar →</a></div></article>
@@ -644,9 +680,10 @@ footer img{width:56px;height:54px;object-fit:contain}
 <div class="mline" id="mline"><i></i></div>
 <div class="steps">
 <div class="step"><span class="mono">Passo 01</span><h3>Avaliação completa</h3><p>Histórico, rotina, exames, objetivos e avaliação física, com escuta atenta.</p></div>
-<div class="step"><span class="mono">Passo 02</span><h3>Plano construído com você</h3><p>Na primeira consulta montamos juntas cada refeição, para caber no seu paladar e na sua rotina. Você já sai com o esboço do plano.</p></div>
+<div class="step"><span class="mono">Passo 02</span><h3>Plano construído com você</h3><p>Na consulta montamos juntas o esboço do plano, para caber no seu paladar e na sua rotina. Em até 24 horas, o plano completo chega no aplicativo.</p></div>
 <div class="step"><span class="mono">Passo 03</span><h3>Acompanhamento</h3><p>Suporte contínuo pelo WhatsApp para dúvidas e ajustes ilimitados durante todo o período contratado: 30, 90 ou 180 dias.</p></div>
 </div>
+<div class="alem rv"><span class="tag mono"><i></i>Saúde por completo</span><div><h3>Um cuidado que vai <span class="it">além do prato</span>.</h3><p>Meu acompanhamento vai além da elaboração de uma dieta. Também considero sua saúde de forma integral, avaliando, quando necessário, seus exames laboratoriais e possíveis necessidades de suplementação. Se houver indicação durante a nossa trajetória, a suplementação será prescrita de forma individualizada, de acordo com as suas necessidades.</p></div></div>
 </div>
 
 <div class="goal rv">
@@ -765,7 +802,7 @@ var IMG='https://images.unsplash.com/';
 var G=[['Lipedema','Lipedema','Estratégia alimentar para aliviar sintomas e apoiar o tratamento.','https://images.pexels.com/photos/4672470/pexels-photo-4672470.jpeg?auto=compress&cs=tinysrgb&w=900'],
 ['Emagrecer','Emagrecimento e reeducação alimentar','Seja para perder poucos quilos ou para uma perda maior, como 20 kg ou mais: um plano que cabe na sua vida real.','img/filosofia-prato.webp'],
 ['Tratar a obesidade','Tratamento da obesidade','Acompanhamento especializado, sem julgamentos. O de 6 meses é o mais indicado.','https://images.pexels.com/photos/12599543/pexels-photo-12599543.jpeg?auto=compress&cs=tinysrgb&w=900'],
-['Uso canetas','Canetas emagrecedoras','Como comer certo durante o uso das canetas para emagrecer mais e melhor.','https://images.pexels.com/photos/7653692/pexels-photo-7653692.jpeg?auto=compress&cs=tinysrgb&w=900'],
+['Uso canetas','Tratamento medicamentoso para emagrecer','Acompanhamento nutricional durante o uso das canetas, preservando a massa muscular e evitando o efeito rebote.','https://images.pexels.com/photos/7653692/pexels-photo-7653692.jpeg?auto=compress&cs=tinysrgb&w=900'],
 ['Menopausa','Emagrecimento na menopausa','Cuidado nutricional para as mudanças do corpo nessa fase.','https://images.pexels.com/photos/7500425/pexels-photo-7500425.jpeg?auto=compress&cs=tinysrgb&w=900'],
 ['Cuidar da saúde','Doenças crônicas','Diabetes, hipertensão e colesterol: alimentação para melhorar exames e saúde.','https://images.pexels.com/photos/6823480/pexels-photo-6823480.jpeg?auto=compress&cs=tinysrgb&w=900']];
 var chips=document.getElementById('chips'),gimg=document.getElementById('gimg');
