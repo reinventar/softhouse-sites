@@ -525,6 +525,15 @@ p{text-wrap:pretty}
 .reels{display:none!important}
 #metodo{display:none!important}
 .plan.star .ptx>p:not(.pl),.plan.d2 .ptx>p:not(.pl){display:none}
+
+/* ajustes finais */
+.plan.star ul{color:#fff}
+.quem .wrap{align-items:center}
+@media (min-width:1001px){.quem{padding:120px 0 40px}
+#prato,#zoom{height:180vh}
+.revs{padding:110px 0 30px}.rhead{margin-bottom:30px}.rhead h2{margin-top:10px}
+.rmq{gap:12px}.rtrack{gap:12px}.rmq .rcard{padding:18px 22px;gap:8px}.rmq .rcard p{font-size:14.5px;line-height:1.5}
+.rsum{padding:24px 26px}}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Karolaine Ribeiro · Nutricionista","description":"Nutrição clínica: emagrecimento e reeducação alimentar, obesidade, canetas emagrecedoras, pré e pós-bariátrica, lipedema, doenças crônicas, menopausa e saúde intestinal.","telephone":"+55 32 99964-9605","address":{"@type":"PostalAddress","streetAddress":"R. Padre José Maria Xavier, 123","addressLocality":"São João del Rei","addressRegion":"MG","postalCode":"36307-340","addressCountry":"BR"},"url":"https://karolaine.reinventar.dev","sameAs":["https://www.instagram.com/nutrikarolaineribeiro"]}</script>
 </head>
@@ -589,8 +598,8 @@ p{text-wrap:pretty}
 </section>
 
 <div class="strip" aria-hidden="true"><div>
-<span><span class="it">Lipedema</span></span><span class="d"></span><span>Emagrecimento <span class="it">saudável</span></span><span class="d"></span><span>Tratamento da <span class="it">obesidade</span></span><span class="d"></span><span>Canetas <span class="it">emagrecedoras</span></span><span class="d"></span><span>Pré e pós-<span class="it">bariátrica</span></span><span class="d"></span><span>Emagrecimento na <span class="it">menopausa</span></span><span class="d"></span><span>Saúde <span class="it">intestinal</span></span><span class="d"></span>
-<span><span class="it">Lipedema</span></span><span class="d"></span><span>Emagrecimento <span class="it">saudável</span></span><span class="d"></span><span>Tratamento da <span class="it">obesidade</span></span><span class="d"></span><span>Canetas <span class="it">emagrecedoras</span></span><span class="d"></span><span>Pré e pós-<span class="it">bariátrica</span></span><span class="d"></span><span>Emagrecimento na <span class="it">menopausa</span></span><span class="d"></span><span>Saúde <span class="it">intestinal</span></span><span class="d"></span>
+<span>Tratamento da <span class="it">obesidade</span></span><span class="d"></span><span><span class="it">Lipedema</span></span><span class="d"></span><span>Emagrecimento na <span class="it">menopausa</span></span><span class="d"></span><span>Reeducação <span class="it">alimentar</span></span><span class="d"></span><span>Tratamento <span class="it">medicamentoso</span></span><span class="d"></span><span>Pré e pós-<span class="it">bariátrica</span></span><span class="d"></span><span>Doenças <span class="it">crônicas</span></span><span class="d"></span><span>Saúde <span class="it">intestinal</span></span><span class="d"></span>
+<span>Tratamento da <span class="it">obesidade</span></span><span class="d"></span><span><span class="it">Lipedema</span></span><span class="d"></span><span>Emagrecimento na <span class="it">menopausa</span></span><span class="d"></span><span>Reeducação <span class="it">alimentar</span></span><span class="d"></span><span>Tratamento <span class="it">medicamentoso</span></span><span class="d"></span><span>Pré e pós-<span class="it">bariátrica</span></span><span class="d"></span><span>Doenças <span class="it">crônicas</span></span><span class="d"></span><span>Saúde <span class="it">intestinal</span></span><span class="d"></span>
 </div></div>
 
 <section class="quem" id="para-quem" aria-label="Para quem é o acompanhamento">
@@ -852,13 +861,13 @@ hf.forEach(function(e,k){var d=dirs[e.dataset.f],bob=Math.sin(now*.8+k*1.7)*10;
 e.style.transform='translate('+(mx*(30+k*12)+d[0]*hp*260)+'px,'+(my*(30+k*12)+d[1]*hp*260+bob)+'px) rotate('+(Math.sin(now*.5+k)*6+hp*(k%2?40:-40))+'deg)'});
 if(vw>1000)panel.style.transform='translateY('+(hp*40)+'px)';
 /* photo scenes (smoothed) */
-SC.forEach(function(c){var target=prog(c.el);c.s+=(target-c.s)*.085;if(Math.abs(target-c.s)<.0004)c.s=target;var s=c.s;
-var q=ease(cl((s-.02)/.5,0,1));
+SC.forEach(function(c){var _r=c.el.getBoundingClientRect(),target=cl(-_r.top/(_r.height-innerHeight),-.6,1);c.s+=(target-c.s)*.085;if(Math.abs(target-c.s)<.0004)c.s=target;var s=c.s;
+var q=ease(cl((s+.5)/.8,0,1));
 c.img.style.clipPath='inset('+(100*(1-q))+'% 0 0 0)';
 c.pic.style.transform='translateY('+(-(1-q)*12)+'%) scale('+(1.16-.16*cl(s/.9,0,1))+')';
-c.img.style.setProperty('--o',cl((s-.4)/.2,0,1));
-var lt=cl((s-.18)/.22,0,1);c.label.style.opacity=1-lt;c.label.style.transform='translateY('+(-lt*60)+'px)';
-var tp=cl((s-.5)/.16,0,1);c.text.style.opacity=tp;c.text.style.transform='translateY(calc(-50% + '+((1-tp)*30)+'px))';
+c.img.style.setProperty('--o',cl((s-.12)/.2,0,1));
+var lt=cl((s+.12)/.25,0,1);c.label.style.opacity=1-lt;c.label.style.transform='translateY('+(-lt*60)+'px)';
+var tp=cl((s-.2)/.16,0,1);c.text.style.opacity=tp;c.text.style.transform='translateY(calc(-50% + '+((1-tp)*30)+'px))';
 if(c.chips)c.chips.style.opacity=cl((s-.66)/.14,0,1);
 if(c.fr)c.fr.forEach(function(e,k){var f=cl(s/.4,0,1),d=k%2?1:-1;e.style.opacity=1-f;e.style.transform='translate('+(d*f*200)+'px,'+(Math.sin(now*.8+k)*8-f*90)+'px) rotate('+(d*f*40+Math.sin(now*.6+k)*5)+'deg)'});
 });
