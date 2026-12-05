@@ -216,7 +216,7 @@ html{scroll-snap-type:y proximity}
 .cine{position:relative;height:calc((var(--n,7) + 1)*100vh);margin-top:-68px}
 .stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:#0d0c0b}
 .scene{position:absolute;inset:0;overflow:hidden;visibility:hidden}
-.scene img{position:absolute;left:0;top:-9%;width:100%;height:118%;object-fit:cover;will-change:transform}
+.scene img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;will-change:transform}
 .scene .shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(13,12,11,.72) 0,rgba(13,12,11,.2) 55%,rgba(13,12,11,0) 80%),linear-gradient(to top,rgba(13,12,11,.75) 0,transparent 45%)}
 .scene .dim{position:absolute;inset:0;background:#0d0c0b;opacity:0}
 .copy{position:absolute;left:max(5vw,18px);right:max(5vw,18px);bottom:clamp(96px,15vh,160px);display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,.7fr);gap:40px;align-items:end;color:#f7f7f5;will-change:transform,opacity}
@@ -467,11 +467,11 @@ const CATS=[
  {t:'Apresentações de Natal',g:[{d:'Personagens, figurino e música levando o Natal para as ruas.',f:['n3','n1','n2']}]},
  {t:'Atuação e homenagens',g:[{d:'Atuações em encontros, homenagens e eventos especiais.',f:['h1','h2']}]}
 ];
-$('#dir').innerHTML=DIR.map(p=>`<article class="proj reveal"><button class="pimg" data-k="${p.h}" aria-label="Ampliar foto: ${p.t}"><img src="${src(p.h)}" alt="${p.t}" style="object-position:${p.o}"></button><div class="ptxt"><p class="pmeta">${p.m}</p><h3>${p.t}</h3><p>${p.d}</p>${p.b?`<span class="badge">${p.b}</span>`:''}<div class="thumbs">${p.f.map(k=>`<button data-k="${k}" aria-label="Ampliar foto: ${p.t}"><img src="${src(k)}" alt=""></button>`).join('')}</div></div></article>`).join('');
+$('#dir').innerHTML=DIR.map(p=>`<article class="proj reveal"><button class="pimg" data-k="${p.h}" aria-label="Ampliar foto: ${p.t}"><img src="${src(p.h)}" alt="${p.t}" style="object-position:${p.o}" loading="lazy" decoding="async"></button><div class="ptxt"><p class="pmeta">${p.m}</p><h3>${p.t}</h3><p>${p.d}</p>${p.b?`<span class="badge">${p.b}</span>`:''}<div class="thumbs">${p.f.map(k=>`<button data-k="${k}" aria-label="Ampliar foto: ${p.t}"><img src="${src(k)}" alt="" loading="lazy" decoding="async"></button>`).join('')}</div></div></article>`).join('');
 const GAL=[...DIR.flatMap(p=>[p.h,...p.f]),...CATS.flatMap(c=>c.g.flatMap(g=>g.f))];
 $('#tabs').innerHTML=CATS.map((c,i)=>`<button class="tab" data-c="${i}" aria-pressed="${i===0}">${c.t}</button>`).join('');
 const cat=$('#cat');
-const renderCat=i=>{const c=CATS[i];cat.classList.remove('swap');void cat.offsetWidth;cat.classList.add('swap');cat.innerHTML=c.g.map(g=>`${g.h?`<h3 class="cat-h">${g.h}</h3>`:''}<p class="cat-desc">${g.d}</p><div class="cgrid">${g.f.map(k=>`<button data-k="${k}" aria-label="Ampliar foto: ${g.h||c.t}"><img src="${src(k)}" alt="${g.h||c.t}"></button>`).join('')}</div>`).join('')};
+const renderCat=i=>{const c=CATS[i];cat.classList.remove('swap');void cat.offsetWidth;cat.classList.add('swap');cat.innerHTML=c.g.map(g=>`${g.h?`<h3 class="cat-h">${g.h}</h3>`:''}<p class="cat-desc">${g.d}</p><div class="cgrid">${g.f.map(k=>`<button data-k="${k}" aria-label="Ampliar foto: ${g.h||c.t}"><img src="${src(k)}" alt="${g.h||c.t}" loading="lazy" decoding="async"></button>`).join('')}</div>`).join('')};
 renderCat(0);
 $('#tabs').addEventListener('click',e=>{const b=e.target.closest('.tab');if(!b)return;document.querySelectorAll('#tabs .tab').forEach(t=>t.setAttribute('aria-pressed',t===b));renderCat(+b.dataset.c)});
 const lb=$('#lb'),li=$('#lbImg');let lix=0;
