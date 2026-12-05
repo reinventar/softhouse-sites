@@ -213,7 +213,7 @@ footer{background:#f4f4f2;color:#0d0c0b}
 <style>
 /* Cinema · Professora: cenas em tela cheia que trocam com o scroll, como no vídeo de referência */
 html{scroll-snap-type:y proximity}
-.cine{position:relative;height:calc(var(--n,7)*100vh);margin-top:-68px}
+.cine{position:relative;height:calc((var(--n,7) + 1)*100vh);margin-top:-68px}
 .stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:#0d0c0b}
 .scene{position:absolute;inset:0;overflow:hidden;visibility:hidden}
 .scene img{position:absolute;left:0;top:-9%;width:100%;height:118%;object-fit:cover;will-change:transform}
@@ -271,6 +271,39 @@ html{scroll-snap-type:y proximity}
 .cat.swap{animation:catin .6s ease}
 @keyframes catin{from{opacity:0;transform:translateY(14px)}}
 </style>
+<style>
+/* Sobre: ponte entre a abertura em cenas e o resto da página */
+.sobre{position:relative;z-index:2;padding-top:clamp(24px,4vw,56px);margin-top:-65vh;margin-top:-65svh}
+.squote{max-width:980px;margin:0 0 clamp(48px,7vw,96px)}
+.skick{font-size:14px;color:var(--mute);margin:0 0 22px;display:flex;align-items:center;gap:14px}
+.skick::before{content:"";width:40px;height:1px;background:var(--mute)}
+.quote{font-weight:300;font-size:clamp(32px,4.6vw,60px);line-height:1.08;letter-spacing:-.035em;margin:0;text-wrap:balance}
+.qsub{color:var(--mute);font-size:clamp(17px,1.5vw,20px);max-width:56ch;margin:26px 0 0}
+.sgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(36px,6vw,96px);align-items:center}
+.sfotos{position:relative;padding:0 14% 12% 0}
+.sfotos figure{margin:0;overflow:hidden;border-radius:22px;background:var(--line)}
+.sf1{aspect-ratio:4/5}
+.sf1 img,.sf2 img{width:100%;height:100%;object-fit:cover;display:block}
+.sf1 img{object-position:50% 30%}
+.sf2{position:absolute;right:0;bottom:0;width:58%;aspect-ratio:4/3;border:6px solid var(--bg);border-radius:20px!important;box-shadow:0 30px 60px rgba(0,0,0,.45)}
+.sf2 img{object-position:42% 40%}
+.scap{position:absolute;left:0;bottom:0;max-width:38%;margin:0;font-size:13px;color:var(--mute);line-height:1.45}
+.stxt h2{margin:0 0 26px}
+.stxt p{max-width:58ch;margin:0 0 16px;color:rgba(244,244,242,.86)}
+.fgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;margin:34px 0 0;background:var(--line);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.fgrid div{background:var(--bg);padding:18px 20px}
+.fgrid dt{font-size:13px;color:var(--mute);margin-bottom:6px}
+.fgrid dd{margin:0;font-size:15px}
+.sfotos.reveal{transform:translateY(40px) scale(.97)}
+.sfotos.reveal.in{transform:none}
+.stxt.reveal{transition-delay:.15s}
+@media(max-width:860px){
+ .sgrid{grid-template-columns:minmax(0,1fr)}
+ .sfotos{padding:0 10% 18% 0}
+ .scap{max-width:34%}
+}
+@media(max-width:520px){.fgrid{grid-template-columns:minmax(0,1fr)}.scap{display:none}.sfotos{padding:0 8% 16% 0}}
+</style>
 </head>
 <body>
 
@@ -293,23 +326,32 @@ html{scroll-snap-type:y proximity}
  <section class="cine" id="cine" aria-label="Apresentação"><div class="stage" id="stage"></div><div class="pager" aria-hidden="true"><span id="pNum">01</span><span class="bar"><b id="pBar"></b></span><span id="pTot">07</span></div><a class="hint" href="#sobre">Role para descobrir ↓</a><div id="snaps"></div></section>
 
 
- <section class="band" id="sobre">
-  <div class="wrap about reveal">
-   <div>
-    <h2 style="margin-bottom:28px">Sobre mim</h2>
-    <p>Sou professora de teatro, arte-educadora e atriz, com DRT 0014172/MG. Sou licencianda em Teatro pela Universidade Federal de São João del-Rei (UFSJ).</p>
-    <p>Levo o teatro para salas de aula, praças e eventos: aulas com crianças e adolescentes, apresentações abertas ao público, recreação e atuações em homenagens.</p>
-    <p>Em agosto de 2026, apareci no MG1 (MGTV 1ª Edição · Centro-Oeste) como professora de teatro, falando sobre a intervenção “Pelo fim da violência contra a mulher”, com o trabalho intitulado “A Arte Como Denúncia e Escuta”.</p>
-    <p>Acredito no teatro como espaço de escuta, presença e expressão. Em cada turma, o corpo, a voz e a imaginação se tornam caminhos de descoberta, permitindo que cada aluno se reconheça e se expresse em cena.</p>
+ <section class="band sobre" id="sobre">
+  <div class="wrap">
+   <div class="squote reveal">
+    <p class="skick">Sobre mim</p>
+    <p class="quote">Acredito no teatro como espaço de escuta, presença e expressão.</p>
+    <p class="qsub">Em cada turma, o corpo, a voz e a imaginação se tornam caminhos de descoberta, permitindo que cada aluno se reconheça e se expresse em cena.</p>
    </div>
-   <dl class="ficha">
-    <div><dt>Atuação</dt><dd>Professora · arte-educadora · atriz</dd></div>
-    <div><dt>Formação</dt><dd>Licenciatura em Teatro · UFSJ</dd></div>
-    <div><dt>Públicos</dt><dd>Crianças, adolescentes, famílias</dd></div>
-    <div><dt>Onde</dt><dd>Escolas, praças, palcos e eventos</dd></div>
-    <div><dt>Na TV</dt><dd>MG1 · agosto de 2026</dd></div>
-    <div><dt>Registro</dt><dd>DRT 0014172/MG</dd></div>
-   </dl>
+   <div class="sgrid">
+    <div class="sfotos reveal">
+     <figure class="sf1"><img src="img/d9.webp" alt="Karoline Maia recebe flores do elenco ao fim do espetáculo Moana – Além dos Recifes" loading="lazy"></figure>
+     <figure class="sf2"><img src="img/a14.webp" alt="Karoline Maia com uma de suas turmas de teatro" loading="lazy"></figure>
+     <p class="scap">Homenagem do elenco ao fim de “Moana – Além dos Recifes”, 2026.</p>
+    </div>
+    <div class="stxt reveal">
+     <h2>Professora, diretora e atriz</h2>
+     <p>Sou professora de teatro, arte-educadora e atriz, com DRT 0014172/MG. Sou licencianda em Teatro pela Universidade Federal de São João del-Rei (UFSJ).</p>
+     <p>Levo o teatro para salas de aula, praças e eventos: aulas com crianças e adolescentes, apresentações abertas ao público, recreação e atuações em homenagens.</p>
+     <p>Em agosto de 2026, apareci no MG1 (MGTV 1ª Edição · Centro-Oeste) como professora de teatro, falando sobre a intervenção “Pelo fim da violência contra a mulher”, com o trabalho intitulado “A Arte Como Denúncia e Escuta”.</p>
+     <dl class="fgrid">
+      <div><dt>Formação</dt><dd>Licenciatura em Teatro · UFSJ</dd></div>
+      <div><dt>Públicos</dt><dd>Crianças, adolescentes e famílias</dd></div>
+      <div><dt>Onde</dt><dd>Escolas, praças, palcos e eventos</dd></div>
+      <div><dt>Na TV</dt><dd>MG1 · agosto de 2026</dd></div>
+     </dl>
+    </div>
+   </div>
   </div>
  </section>
 
@@ -467,9 +509,10 @@ const clamp=(x,a,b)=>Math.min(b,Math.max(a,x)),ease=x=>1-(1-x)**3;
 let ticking=false;
 const frame=()=>{
  ticking=false;
- const total=cine.offsetHeight-innerHeight,r=cine.getBoundingClientRect();
- const prog=clamp(-r.top/Math.max(total,1),0,1),p=prog*(N-1);
- cine.classList.toggle('past',r.bottom<innerHeight*.6);
+ const r=cine.getBoundingClientRect(),vh=innerHeight,sc=Math.max(0,-r.top)/vh;
+ const p=Math.min(sc,N-1),prog=p/Math.max(N-1,1),o=clamp((sc-(N-1))/.5,0,1);
+ cine.classList.toggle('past',o>.55);
+ const pg=document.querySelector('.cine .pager'),hn=document.querySelector('.cine .hint');pg.style.opacity=1-o*2.2;if(hn)hn.style.opacity=1-o*2.2;
  $('#pNum').textContent=pad(Math.round(p)+1);$('#pBar').style.width=(prog*100)+'%';
  scenes.forEach((s,i)=>{
   const d=p-i;
@@ -485,9 +528,11 @@ const frame=()=>{
   }else{
    const q=Math.min(d,1);
    s.el.style.clipPath='none';
-   s.img.style.transform=`translateY(${-q*16}%) scale(${1+q*.08})`;
-   s.dim.style.opacity=q*.75;
-   s.copy.style.transform=`translateY(${-q*140}px)`;s.copy.style.opacity=1-q*1.3;
+   const last=i===N-1,e=last?ease(o):0;
+   s.img.style.transform=last?`scale(${1+e*.07})`:`translateY(${-q*16}%) scale(${1+q*.08})`;
+   s.img.style.filter=last&&e>0?`blur(${e*6}px)`:'';
+   s.dim.style.opacity=last?e:q*.75;
+   s.copy.style.transform=last?`translateY(${-e*90}px)`:`translateY(${-q*140}px)`;s.copy.style.opacity=last?1-e*1.5:1-q*1.3;
    s.lines.forEach(l=>l.style.transform='none');s.desc.style.opacity='';s.kick.style.opacity='';
   }
  });
