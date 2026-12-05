@@ -212,7 +212,7 @@ footer{background:#f4f4f2;color:#1c1b1a}
 </style>
 <style>
 /* Cinema · Professora: cenas em tela cheia que trocam com o scroll, como no vídeo de referência */
-html{scroll-snap-type:y proximity}
+html{scroll-snap-type:none}
 .cine{position:relative;height:calc((var(--n,7) + 1)*100vh);margin-top:-68px}
 .stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:#1c1b1a}
 .scene{position:absolute;inset:0;overflow:hidden;visibility:hidden}
@@ -225,10 +225,6 @@ html{scroll-snap-type:y proximity}
 .big span{display:block;overflow:hidden;padding-bottom:.07em;margin-bottom:-.07em}
 .big i{display:block;font-style:normal;will-change:transform}
 .desc{font-size:15px;line-height:1.55;max-width:32ch;margin:0;opacity:.88}
-.scene:first-child .big i{animation:rise 1.2s cubic-bezier(.2,.8,.2,1) backwards}
-.scene:first-child .big span+span i{animation-delay:.12s}
-.scene:first-child .desc,.scene:first-child .kicker{animation:fade 1.2s .35s ease backwards}
-.scene:first-child img{animation:zoom 2.2s cubic-bezier(.2,.8,.2,1) backwards}
 @keyframes rise{from{transform:translateY(110%)}}
 @keyframes fade{from{opacity:0;transform:translateY(16px)}}
 @keyframes zoom{from{transform:scale(1.18)}}
@@ -313,6 +309,21 @@ body{background:#1c1b1a}
 .fgrid div{background:rgba(28,27,26,.72)}
 .card{background:rgba(255,255,255,.045)}
 header{background:rgba(28,27,26,.55)}
+</style>
+<style>
+/* abertura em cenas: cada rolagem apresenta a próxima cena completa */
+.scene{visibility:hidden;opacity:0;transition:opacity 1s cubic-bezier(.4,0,.2,1),visibility 0s linear 1s}
+.scene.on,.scene.was{visibility:visible;transition:opacity 1s cubic-bezier(.4,0,.2,1),visibility 0s}
+.scene.on{opacity:1}.scene.was{opacity:1}
+.scene img{transform:scale(1.1);transition:transform 1.6s cubic-bezier(.2,.8,.2,1),filter .3s}
+.scene.on img{transform:scale(1.02);transition:transform 7s cubic-bezier(.15,.6,.2,1),filter .3s}
+.scene .big i{transform:translateY(110%);transition:transform .25s ease}
+.scene.on .big i{transform:none;transition:transform 1s cubic-bezier(.2,.8,.2,1) .35s}
+.scene.on .big span+span i{transition-delay:.5s}
+.scene .kicker,.scene .desc{opacity:0;transform:translateY(14px);transition:opacity .3s,transform .3s}
+.scene.on .kicker,.scene.on .desc{opacity:1;transform:none;transition:opacity .8s ease .75s,transform .8s ease .75s}
+.scene.was .copy{opacity:0!important;transition:opacity .35s}
+@media (prefers-reduced-motion:reduce){.scene,.scene img,.scene .big i,.scene .kicker,.scene .desc{transition:none!important}}
 </style>
 </head>
 <body>
@@ -515,6 +526,40 @@ stage.innerHTML=SC.map((c,i)=>`<div class="scene" style="z-index:${i+1}"><img sr
 $('#snaps').innerHTML=SC.map((c,i)=>`<div class="snap" style="top:${i*100}vh"></div>`).join('');
 const scenes=[...stage.children].map(el=>({el,img:el.querySelector('img'),dim:el.querySelector('.dim'),copy:el.querySelector('.copy'),lines:[...el.querySelectorAll('.big i')],desc:el.querySelector('.desc'),kick:el.querySelector('.kicker')}));
 const clamp=(x,a,b)=>Math.min(b,Math.max(a,x)),ease=x=>1-(1-x)**3;
+let cur=-1;
+function setActive(n){
+ n=clamp(n,0,N-1);if(n===cur)return;
+ const prev=cur;cur=n;$('#pNum').textContent=pad(n+1);
+ scenes.forEach((s,i)=>{
+  s.el.classList.toggle('on',i===n);
+  s.el.classList.toggle('was',i===prev);
+  s.el.style.zIndex=i===n?N+2:(i===prev?N+1:i+1);
+ });
+ if(prev>=0)setTimeout(()=>{if(cur!==prev)scenes[prev].el.classList.remove('was')},1300);
+}
+/* uma rolagem = uma cena inteira */
+let lock=false;
+const pinned=()=>{const r=cine.getBoundingClientRect();return r.top<=2&&r.bottom>=innerHeight-2};
+const goTo=n=>{lock=true;scrollTo({top:cine.offsetTop+n*innerHeight,behavior:'smooth'});setTimeout(()=>{lock=false},1150)};
+const step=(dir,ev)=>{
+ if(!pinned())return false;
+ const sc=Math.max(0,-cine.getBoundingClientRect().top)/innerHeight;
+ if(sc>N-1+.02)return false;
+ const t=cur+dir;
+ if(t<0||t>N-1)return false;
+ if(ev)ev.preventDefault();
+ if(!lock)goTo(t);
+ return true;
+};
+let lastW=0;
+addEventListener('wheel',e=>{const now=performance.now(),fresh=now-lastW>260;lastW=now;if(Math.abs(e.deltaY)<2)return;
+ if(lock||!fresh){if(pinned()&&Math.max(0,-cine.getBoundingClientRect().top)/innerHeight<N-1-.02)e.preventDefault();return}
+ step(e.deltaY>0?1:-1,e)},{passive:false});
+let ty=null;
+addEventListener('touchstart',e=>{ty=e.touches[0].clientY},{passive:true});
+addEventListener('touchmove',e=>{if(ty===null)return;const dy=ty-e.touches[0].clientY;if(Math.abs(dy)>30){if(step(dy>0?1:-1,e))ty=null}else if(pinned()&&Math.max(0,-cine.getBoundingClientRect().top)/innerHeight<N-1-.02)e.preventDefault()},{passive:false});
+addEventListener('touchend',()=>{ty=null},{passive:true});
+addEventListener('keydown',e=>{if(lb.classList.contains('on'))return;const d={ArrowDown:1,PageDown:1,' ':1,ArrowUp:-1,PageUp:-1}[e.key];if(d)step(d,e)});
 let ticking=false;
 const frame=()=>{
  ticking=false;
@@ -522,29 +567,12 @@ const frame=()=>{
  const p=Math.min(sc,N-1),prog=p/Math.max(N-1,1),o=clamp((sc-(N-1))/.5,0,1);
  cine.classList.toggle('past',o>.55);
  const pg=document.querySelector('.cine .pager'),hn=document.querySelector('.cine .hint');pg.style.opacity=1-o*2.2;if(hn)hn.style.opacity=1-o*2.2;
- $('#pNum').textContent=pad(Math.round(p)+1);$('#pBar').style.width=(prog*100)+'%';
- scenes.forEach((s,i)=>{
-  const d=p-i,last=i===N-1;
-  if(d<=-1||(d>=1&&!last)){s.el.style.visibility='hidden';return}
-  s.el.style.visibility='visible';s.el.style.clipPath='none';
-  if(d<0){ /* entrando: aparece por dissolução, sem deslizar */
-   const q=1+d,e=ease(clamp((q-.15)/.7,0,1));
-   s.el.style.opacity=e;
-   s.img.style.transform=`scale(${1.1-.06*q})`;s.img.style.filter='';
-   s.dim.style.opacity=0;s.copy.style.transform='none';s.copy.style.opacity=1;
-   s.lines.forEach((l,j)=>{const k=ease(clamp((q-.55-j*.1)/.35,0,1));l.style.transform=`translateY(${(1-k)*110}%)`});
-   const k2=ease(clamp((q-.75)/.25,0,1));s.desc.style.opacity=k2;s.kick.style.opacity=k2;
-  }else{ /* em cena e saindo: zoom lento, texto se despede antes da troca */
-   const q=Math.min(d,1),e=last?ease(o):0;
-   s.el.style.opacity=1;
-   s.img.style.transform=`scale(${1.04-.04*q+e*.05})`;
-   s.img.style.filter=last&&e>0?`blur(${e*6}px)`:'';
-   s.dim.style.opacity=last?e:0;
-   const t=last?e:ease(clamp(q/.4,0,1));
-   s.copy.style.opacity=1-t;s.copy.style.transform=`translateY(${-t*40}px)`;
-   s.lines.forEach(l=>l.style.transform='none');s.desc.style.opacity='';s.kick.style.opacity='';
-  }
- });
+ $('#pBar').style.width=(prog*100)+'%';
+ setActive(Math.round(p));
+ /* saída da última cena para o Sobre (acompanha a rolagem) */
+ const L=scenes[N-1],e=ease(o);
+ L.dim.style.opacity=e;L.img.style.filter=e>0?`blur(${e*6}px)`:'';
+ L.copy.style.opacity=o>0?1-e*1.5:'';L.copy.style.transform=o>0?`translateY(${-e*90}px)`:'';
 };
 const req=()=>{if(!ticking){ticking=true;requestAnimationFrame(frame)}};
 addEventListener('scroll',req,{passive:true});addEventListener('resize',req);
