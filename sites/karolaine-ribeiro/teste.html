@@ -548,6 +548,29 @@ p{text-wrap:pretty}
 .app,.goal{position:relative}
 .app::before{content:"";position:absolute;left:50%;top:40px;width:120px;height:1px;transform:translateX(-50%);background:linear-gradient(90deg,transparent,var(--teal),transparent);opacity:.5}
 .quem .qsolo{grid-column:1/-1;max-width:980px}.quem .qsolo h2{font-size:clamp(30px,4.4vw,58px)}.plan:not(.star) .btn{background:var(--deep);color:#fff!important}
+.quem{padding:120px 0 60px!important;position:relative;overflow:hidden}
+.quem .wrap{display:block!important}
+.quem .qsolo{position:relative;max-width:1080px;margin:0 auto;text-align:center}
+.quem .qsolo .tag{justify-content:center}
+.quem .qglow{position:absolute;left:50%;top:50%;width:min(900px,120vw);aspect-ratio:1;transform:translate(-50%,-50%);background:radial-gradient(circle,rgba(18,116,104,.13) 0%,rgba(243,199,132,.10) 35%,rgba(255,255,255,0) 65%);pointer-events:none;z-index:-1}
+.quem .qsolo h2{font-size:clamp(32px,5vw,68px)!important;line-height:1.06!important;letter-spacing:-.02em;margin-top:22px!important}
+.quem .qsolo h2 .w{display:inline-block;opacity:0;transform:translateY(.45em);filter:blur(6px);transition:opacity .9s ease,transform 1s cubic-bezier(.16,.8,.2,1),filter .9s ease;transition-delay:calc(var(--i)*70ms)}
+.quem .qsolo.in h2 .w{opacity:1;transform:none;filter:none}
+.quem .qsolo h2 .it{color:var(--teal);background:linear-gradient(transparent 72%,rgba(243,199,132,.45) 72%,rgba(243,199,132,.45) 92%,transparent 92%);padding:0 .08em}
+.quem .qline{width:1px;height:56px;margin:34px auto 26px;background:rgba(14,59,53,.15);position:relative;overflow:hidden}
+.quem .qline i{position:absolute;left:0;top:-100%;width:100%;height:100%;background:var(--teal)}
+.quem .qsolo.in .qline i{animation:qdrop 1.4s .9s cubic-bezier(.6,0,.2,1) forwards}
+@keyframes qdrop{to{top:0}}
+.quem .qplans{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;opacity:0;transform:translateY(14px);transition:opacity .8s 1.3s ease,transform .8s 1.3s ease}
+.quem .qsolo.in .qplans{opacity:1;transform:none}
+.quem .qplans a{display:inline-flex;align-items:baseline;gap:7px;padding:12px 20px;border-radius:999px;border:1px solid rgba(14,59,53,.14);background:rgba(255,255,255,.7);color:var(--deep);text-decoration:none;transition:transform .3s ease,background .3s ease}
+.quem .qplans a:hover{transform:translateY(-2px);background:#fff}
+.quem .qplans b{font-size:20px;font-weight:500}
+.quem .qplans span{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase;opacity:.7}
+.quem .qplans a.hi{background:var(--deep);border-color:var(--deep);color:#fff}
+.quem .qplans a.hi span{color:#F3C784;opacity:1}
+@media (max-width:760px){.quem{padding:80px 0 40px!important}.quem .qline{height:40px;margin:26px auto 20px}.quem .qplans a{padding:10px 16px}}
+@media (prefers-reduced-motion:reduce){.quem .qsolo h2 .w,.quem .qplans{opacity:1;transform:none;filter:none;transition:none}.quem .qline i{top:0}}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Karolaine Ribeiro · Nutricionista","description":"Nutrição clínica: emagrecimento e reeducação alimentar, obesidade, canetas emagrecedoras, pré e pós-bariátrica, lipedema, doenças crônicas, menopausa e saúde intestinal.","telephone":"+55 32 99964-9605","address":{"@type":"PostalAddress","streetAddress":"R. Padre José Maria Xavier, 123","addressLocality":"São João del Rei","addressRegion":"MG","postalCode":"36307-340","addressCountry":"BR"},"url":"https://karolaine.reinventar.dev","sameAs":["https://www.instagram.com/nutrikarolaineribeiro"]}</script>
 </head>
@@ -618,7 +641,12 @@ p{text-wrap:pretty}
 
 <section class="quem" id="para-quem" aria-label="Para quem é o acompanhamento">
 <div class="wrap">
-<div class="rv qsolo"><span class="tag mono"><i></i>Para quem é</span><h2>Um acompanhamento nutricional especializado para <span class="it">cada momento</span> do seu emagrecimento.</h2></div>
+<div class="qsolo" id="qsolo"><div class="qglow" aria-hidden="true"></div>
+<span class="tag mono"><i></i>Para quem é</span>
+<h2><span class="w" style="--i:0">Um</span> <span class="w" style="--i:1">acompanhamento</span> <span class="w" style="--i:2">nutricional</span> <span class="w" style="--i:3">especializado</span> <span class="w" style="--i:4">para</span> <span class="w it" style="--i:5">cada momento</span> <span class="w" style="--i:6">do</span> <span class="w" style="--i:7">seu</span> <span class="w" style="--i:8">emagrecimento.</span></h2>
+<div class="qline" aria-hidden="true"><i></i></div>
+<div class="qplans"><a href="#acomp"><b>30</b><span>dias</span></a><a href="#acomp"><b>90</b><span>dias</span></a><a href="#acomp" class="hi"><b>180</b><span>dias · mais escolhido</span></a></div>
+</div>
 </div>
 </section>
 
@@ -925,5 +953,6 @@ document.getElementById('form').addEventListener('submit',function(e){e.preventD
 window.open(WA+encodeURIComponent('Olá, Karolaine! Meu nome é '+f.nome.value+'. '+f.mensagem.value),'_blank','noopener')});
 })();
 </script>
+<script>(function(){var q=document.getElementById('qsolo');if(!q)return;if(!('IntersectionObserver' in window)){q.classList.add('in');return}var o=new IntersectionObserver(function(e){if(e[0].isIntersecting){q.classList.add('in');o.disconnect()}},{threshold:.35});o.observe(q)})();</script>
 </body>
 </html>
