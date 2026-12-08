@@ -548,6 +548,50 @@ p{text-wrap:pretty}
 .app,.goal{position:relative}
 .app::before{content:"";position:absolute;left:50%;top:40px;width:120px;height:1px;transform:translateX(-50%);background:linear-gradient(90deg,transparent,var(--teal),transparent);opacity:.5}
 .quem .qsolo{grid-column:1/-1;max-width:980px}.quem .qsolo h2{font-size:clamp(30px,4.4vw,58px)}.plan:not(.star) .btn{background:var(--deep);color:#fff!important}
+.quem{padding:120px 0 60px!important;position:relative;overflow:hidden}
+.quem .wrap{display:block!important}
+.quem .qsolo{position:relative;max-width:1080px;margin:0 auto;text-align:center}
+.quem .qsolo .tag{justify-content:center}
+.quem .qglow{position:absolute;left:50%;top:50%;width:min(900px,120vw);aspect-ratio:1;transform:translate(-50%,-50%);background:radial-gradient(circle,rgba(18,116,104,.13) 0%,rgba(243,199,132,.10) 35%,rgba(255,255,255,0) 65%);pointer-events:none;z-index:-1}
+.quem .qsolo h2{font-size:clamp(32px,5vw,68px)!important;line-height:1.06!important;letter-spacing:-.02em;margin-top:22px!important}
+.quem .qsolo h2 .w{display:inline-block;opacity:0;transform:translateY(.45em);filter:blur(6px);transition:opacity .9s ease,transform 1s cubic-bezier(.16,.8,.2,1),filter .9s ease;transition-delay:calc(var(--i)*70ms)}
+.quem .qsolo.in h2 .w{opacity:1;transform:none;filter:none}
+.quem .qsolo h2 .it{color:var(--teal);background:linear-gradient(transparent 72%,rgba(243,199,132,.45) 72%,rgba(243,199,132,.45) 92%,transparent 92%);padding:0 .08em}
+.quem .qline{width:1px;height:56px;margin:34px auto 26px;background:rgba(14,59,53,.15);position:relative;overflow:hidden}
+.quem .qline i{position:absolute;left:0;top:-100%;width:100%;height:100%;background:var(--teal)}
+.quem .qsolo.in .qline i{animation:qdrop 1.4s .9s cubic-bezier(.6,0,.2,1) forwards}
+@keyframes qdrop{to{top:0}}
+.quem .qplans{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;opacity:0;transform:translateY(14px);transition:opacity .8s 1.3s ease,transform .8s 1.3s ease}
+.quem .qsolo.in .qplans{opacity:1;transform:none}
+.quem .qplans a{display:inline-flex;align-items:baseline;gap:7px;padding:12px 20px;border-radius:999px;border:1px solid rgba(14,59,53,.14);background:rgba(255,255,255,.7);color:var(--deep);text-decoration:none;transition:transform .3s ease,background .3s ease}
+.quem .qplans a:hover{transform:translateY(-2px);background:#fff}
+.quem .qplans b{font-size:20px;font-weight:500}
+.quem .qplans span{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase;opacity:.7}
+.quem .qplans a.hi{background:var(--deep);border-color:var(--deep);color:#fff}
+.quem .qplans a.hi span{color:#F3C784;opacity:1}
+@media (max-width:760px){.quem{padding:80px 0 40px!important}.quem .qline{height:40px;margin:26px auto 20px}.quem .qplans a{padding:10px 16px}}
+@media (prefers-reduced-motion:reduce){.quem .qsolo h2 .w,.quem .qplans{opacity:1;transform:none;filter:none;transition:none}.quem .qline i{top:0}}
+@media (min-width:1000px){.plans{grid-template-columns:1fr 1fr 1fr!important;align-items:stretch;gap:24px}}
+.plan .pimg2,.plan.star .pimg2{height:auto!important;aspect-ratio:4/3;background-size:cover}
+.plan .ptx{gap:12px}
+.plan .lvl{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:6px 0 2px;padding:12px 0;border-top:1px solid rgba(20,33,30,.08);border-bottom:1px solid rgba(20,33,30,.08)}
+.plan .lvl .mono{font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;opacity:.8}
+.plan .dots{display:flex;gap:6px}.plan .dots i{width:26px;height:6px;border-radius:6px;background:rgba(20,33,30,.12)}.plan .dots i.on{background:var(--teal)}
+.plan.star .lvl{border-color:rgba(255,255,255,.14)}.plan.star .dots i{background:rgba(255,255,255,.18)}.plan.star .dots i.on{background:#F3C784}
+.plan .btn{margin-top:auto;align-self:stretch;justify-content:center;text-align:center}
+.plan .btn.ghost{background:transparent!important;color:var(--deep)!important;border:1px solid rgba(14,59,53,.25)}
+.plan .btn.ghost:hover{background:var(--deep)!important;color:#fff!important}
+.plan.star .btn.gold{background:#F3C784!important;color:var(--deep)!important;font-weight:600;box-shadow:0 10px 30px rgba(243,199,132,.35)}
+.plan.star .btn.gold:hover{background:#fff!important}
+.plan .pnote{display:block;margin-top:auto;padding:10px 0 4px;font-size:12.5px;color:#B9D9D1;text-align:center}
+.plan.star li b{color:#F3C784;font-weight:500}
+.plan.star{box-shadow:0 0 0 1px rgba(243,199,132,.55),0 30px 70px rgba(14,59,53,.28)}
+.plan.star::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.14) 45%,transparent 60%);transform:translateX(-120%);z-index:3}
+.plan.star.in::after{animation:pshine 1.6s 1s ease forwards}
+@keyframes pshine{to{transform:translateX(120%)}}
+.plan.star .badge{box-shadow:0 6px 18px rgba(243,199,132,.4)}
+@media (min-width:1000px){.plan h3{min-height:2.1em}.plan .pd{min-height:11.7em}.plan ul{min-height:7.4em}}
+@media (prefers-reduced-motion:reduce){.plan.star::after{display:none}}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Karolaine Ribeiro · Nutricionista","description":"Nutrição clínica: emagrecimento e reeducação alimentar, obesidade, canetas emagrecedoras, pré e pós-bariátrica, lipedema, doenças crônicas, menopausa e saúde intestinal.","telephone":"+55 32 99964-9605","address":{"@type":"PostalAddress","streetAddress":"R. Padre José Maria Xavier, 123","addressLocality":"São João del Rei","addressRegion":"MG","postalCode":"36307-340","addressCountry":"BR"},"url":"https://karolaine.reinventar.dev","sameAs":["https://www.instagram.com/nutrikarolaineribeiro"]}</script>
 </head>
@@ -616,9 +660,14 @@ p{text-wrap:pretty}
 <span>Tratamento da <span class="it">obesidade</span></span><span class="d"></span><span><span class="it">Lipedema</span></span><span class="d"></span><span>Reeducação <span class="it">alimentar</span></span><span class="d"></span><span>Emagrecimento na <span class="it">menopausa</span></span><span class="d"></span><span>Tratamento <span class="it">medicamentoso</span></span><span class="d"></span><span>Pré e pós-<span class="it">bariátrica</span></span><span class="d"></span><span>Diabetes, hipertensão e <span class="it">colesterol</span></span><span class="d"></span><span>Saúde <span class="it">intestinal</span></span><span class="d"></span>
 </div></div>
 
-<section class="quem" id="para-quem" aria-label="Para quem é o acompanhamento">
+<section class="quem" id="para-quem" aria-label="Nutrição para o emagrecimento">
 <div class="wrap">
-<div class="rv qsolo"><span class="tag mono"><i></i>Para quem é</span><h2>Um acompanhamento nutricional especializado para <span class="it">cada momento</span> do seu emagrecimento.</h2></div>
+<div class="qsolo" id="qsolo"><div class="qglow" aria-hidden="true"></div>
+<span class="tag mono"><i></i>Nutrição para o emagrecimento</span>
+<h2><span class="w" style="--i:0">Um</span> <span class="w" style="--i:1">acompanhamento</span> <span class="w" style="--i:2">nutricional</span> <span class="w" style="--i:3">especializado</span> <span class="w" style="--i:4">para</span> <span class="w it" style="--i:5">cada momento</span> <span class="w" style="--i:6">do</span> <span class="w" style="--i:7">seu</span> <span class="w" style="--i:8">emagrecimento.</span></h2>
+<div class="qline" aria-hidden="true"><i></i></div>
+<div class="qplans"><a href="#acomp"><b>30</b><span>dias</span></a><a href="#acomp"><b>90</b><span>dias</span></a><a href="#acomp" class="hi"><b>180</b><span>dias · mais escolhido</span></a></div>
+</div>
 </div>
 </section>
 
@@ -654,12 +703,11 @@ p{text-wrap:pretty}
 
 <section class="acomp" id="acomp" aria-label="Acompanhamentos">
 <div class="wrap">
-<div class="vhead"><div><span class="tag mono rv"><i></i>Acompanhamentos</span><h2 class="rv">Escolha o tempo do <span class="it">seu cuidado</span>.</h2></div>
-<p class="rv d1">Varia de acordo com a sua necessidade, seus objetivos e o nível de acompanhamento que você precisa ou deseja.</p></div>
+<div class="vhead"><div><span class="tag mono rv"><i></i>Acompanhamentos</span><h2 class="rv">Escolha o tempo do <span class="it">seu cuidado</span>.</h2></div></div>
 <div class="plans">
-<article class="plan rv"><div class="pimg2" style="--img:url('img/plano-30.webp');background-position:50% 25%"></div><div class="ptx"><span class="mono">30 dias · 1 consulta</span><h3>Direcionamento nutricional inicial</h3><p class="pl">Porta de entrada para os primeiros resultados.</p><p>Para quem busca avaliação nutricional inicial e um planejamento alimentar individualizado, precisa de orientações pontuais ou quer começar o cuidado sem um compromisso prolongado. Também é uma opção para quem já tem autonomia e não precisa de monitoramento frequente.</p><ul><li>Plano completo no aplicativo</li><li>Suporte para dúvidas e ajustes pelos próximos 30 dias</li></ul><a href="https://wa.me/5532999649605?text=Ol%C3%A1%2C%20Karolaine!%20Quero%20saber%20sobre%20o%20acompanhamento%20de%2030%20dias.">Saber mais →</a></div></article>
-<article class="plan rv d1"><span class="badge mono lt">Construção de hábitos</span><div class="pimg2" style="--img:url('img/plano-90.webp');background-position:50% 22%"></div><div class="ptx"><span class="mono">90 dias · 3 consultas</span><h3>Acompanhamento e construção de hábitos</h3><p>Para quem deseja desenvolver novos hábitos alimentares com leveza e precisa de suporte mais próximo para colocar as orientações em prática e acompanhar sua evolução.</p><ul><li>Check-ins semanais pelo LiveClin</li><li>Ajustes contínuos</li><li>Plano completo no aplicativo</li><li>Suporte pelo WhatsApp</li></ul><a class="btn" href="https://wa.me/5532999649605?text=Ol%C3%A1%2C%20Karolaine!%20Quero%20saber%20sobre%20o%20acompanhamento%20de%2090%20dias.">Quero começar</a></div></article>
-<article class="plan star rv d2"><span class="badge mono">Mais escolhido</span><div class="pimg2" style="--img:url('img/plano-180.webp');background-position:50% 25%"></div><div class="ptx"><span class="mono">180 dias · 6 consultas</span><h3>Acompanhamento contínuo</h3><p class="pl">Para quem busca resultados sustentáveis.</p><p>Um cuidado nutricional mais prolongado, com reavaliações e adaptações ao longo do tempo. Ideal para quem precisa de mais suporte para implementar mudanças, superar dificuldades e consolidar novos hábitos.</p><ul><li>Check-ins semanais pelo LiveClin</li><li>Reavaliações ao longo do processo</li><li>Plano completo no aplicativo</li><li>Suporte pelo WhatsApp</li></ul><a class="btn" href="https://wa.me/5532999649605?text=Ol%C3%A1%2C%20Karolaine!%20Quero%20saber%20sobre%20o%20acompanhamento%20de%20180%20dias.">Quero começar</a></div></article>
+<article class="plan rv"><div class="pimg2" style="--img:url('img/plano-30.webp');background-position:50% 35%"></div><div class="ptx"><span class="mono">30 dias · 1 consulta</span><h3>Direcionamento nutricional inicial</h3><p class="pl">Porta de entrada para os primeiros resultados.</p><p class="pd">Para quem busca avaliação nutricional inicial e um planejamento alimentar individualizado, precisa de orientações pontuais ou quer começar o cuidado sem um compromisso prolongado. Também é uma opção para quem já tem autonomia e não precisa de monitoramento frequente.</p><div class="lvl"><span class="mono">Nível de acompanhamento</span><span class="dots" aria-label="1 de 3"><i class="on"></i><i></i><i></i></span></div><ul><li>Plano completo no aplicativo</li><li>Suporte para dúvidas e ajustes pelos próximos 30 dias</li></ul><a class="btn ghost" href="https://wa.me/5532999649605?text=Ol%C3%A1%2C%20Karolaine!%20Quero%20saber%20sobre%20o%20acompanhamento%20de%2030%20dias.">Saber mais</a></div></article>
+<article class="plan rv d1"><div class="pimg2" style="--img:url('img/plano-90.webp');background-position:50% 38%"></div><div class="ptx"><span class="mono">90 dias · 3 consultas</span><h3>Acompanhamento e construção de hábitos</h3><p class="pl">Para criar hábitos com mais leveza.</p><p class="pd">Para quem deseja desenvolver novos hábitos alimentares com leveza e precisa de suporte mais próximo para colocar as orientações em prática e acompanhar sua evolução.</p><div class="lvl"><span class="mono">Nível de acompanhamento</span><span class="dots" aria-label="2 de 3"><i class="on"></i><i class="on"></i><i></i></span></div><ul><li>Check-ins semanais pelo LiveClin</li><li>Plano completo no aplicativo</li><li>Suporte pelo WhatsApp</li></ul><a class="btn ghost" href="https://wa.me/5532999649605?text=Ol%C3%A1%2C%20Karolaine!%20Quero%20saber%20sobre%20o%20acompanhamento%20de%2090%20dias.">Saber mais</a></div></article>
+<article class="plan star rv d2"><span class="badge mono">★ Mais escolhido</span><div class="pimg2" style="--img:url('img/plano-180.webp');background-position:50% 36%"></div><div class="ptx"><span class="mono">180 dias · 6 consultas</span><h3>Acompanhamento contínuo</h3><p class="pl">Para quem busca resultados sustentáveis.</p><p class="pd">Um cuidado nutricional mais prolongado, com reavaliações e adaptações ao longo do tempo. Ideal para quem precisa de mais suporte para implementar mudanças, superar dificuldades e consolidar novos hábitos.</p><div class="lvl"><span class="mono">Nível de acompanhamento</span><span class="dots" aria-label="3 de 3"><i class="on"></i><i class="on"></i><i class="on"></i></span></div><ul><li>Check-ins semanais pelo LiveClin</li><li><b>Reavaliações ao longo do processo</b></li><li>Plano completo no aplicativo</li><li>Suporte pelo WhatsApp</li></ul><span class="pnote">Mais tempo para transformar a alimentação em estilo de vida.</span><a class="btn gold" href="https://wa.me/5532999649605?text=Ol%C3%A1%2C%20Karolaine!%20Quero%20saber%20sobre%20o%20acompanhamento%20de%20180%20dias.">Quero o acompanhamento completo</a></div></article>
 </div>
 <div class="solo rv"><div class="sh"><span class="tag mono"><i></i>Acompanhamentos de 90 e 180 dias</span><h3>Você não fica sozinha <span class="it">entre as consultas</span>.</h3></div><p>Além do suporte pelo WhatsApp, nos acompanhamentos de 90 e 180 dias usamos o LiveClin para acompanhar sua evolução toda semana, com check-ins sobre hábitos, dificuldades e resultados. Assim, ajusto as estratégias ao longo do processo, sem esperar a próxima consulta.</p></div>
 </div>
@@ -925,5 +973,6 @@ document.getElementById('form').addEventListener('submit',function(e){e.preventD
 window.open(WA+encodeURIComponent('Olá, Karolaine! Meu nome é '+f.nome.value+'. '+f.mensagem.value),'_blank','noopener')});
 })();
 </script>
+<script>(function(){var q=document.getElementById('qsolo');if(!q)return;if(!('IntersectionObserver' in window)){q.classList.add('in');return}var o=new IntersectionObserver(function(e){if(e[0].isIntersecting){q.classList.add('in');o.disconnect()}},{threshold:.35});o.observe(q)})();</script>
 </body>
 </html>
