@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+Disallow: /teste
+Disallow: /moderna
+Disallow: /classica
+Disallow: /editorial
+Disallow: /imersiva
+Disallow: /opcoes-filosofia
+Disallow: /apresentacao
+Disallow: /retorno
+Disallow: /proposta-reinventar-karolaine.pdf
+
+Sitemap: https://nutrikarolaineribeiro.com.br/sitemap.xml
